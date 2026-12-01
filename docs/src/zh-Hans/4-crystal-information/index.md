@@ -23,7 +23,7 @@ title: 晶体信息
 右键点击控件的空白部分，可进行以下操作。
 
 - `从 CIF 或 AMC 导入...` — 以 CIF / AMC 格式导入晶体结构。
-- `导出为 CIF` — 将当前晶体以 CIF 格式导出。
+- `导出为 CIF...` — 将当前晶体以 CIF 格式导出。
 - `Send this crystal to other software` — 将选中的晶体发送至 PDIndexer、ReciPro 等。
 - `对称性信息` — 打开与对称性相关的详细窗口（空间群通用编号、劳厄群与点群、出现规律、Wyckoff position、晶面与晶带轴的几何计算等）。
 - `还原晶胞常数` — 将晶胞参数还原为刚读入时的数值。

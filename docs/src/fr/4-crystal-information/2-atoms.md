@@ -32,5 +32,5 @@ L'onglet `Infos atome` affiche et permet de configurer les informations relative
 Configurez la valence et la composition isotopique utilisées lors du calcul du facteur de diffusion atomique.
 
 - **X-ray** — sélectionnez la valence utilisée pour le calcul du facteur de diffusion atomique élastique pour les rayons X. Les paramètres sont fondés sur *International Tables for Crystallography volume C*.
-- **Electron** — sélectionnez la valence du facteur de diffusion atomique élastique pour les électrons. Les paramètres sont fondés sur Peng (1998, *Acta Cryst.* A54, 481-485).
+- **Electron** — sélectionnez la valence du facteur de diffusion atomique élastique pour les électrons. Les atomes neutres utilisent Kirkland (2010, *Advanced Computing in Electron Microscopy*) et les ions, Peng (1998, *Acta Cryst.* A54, 481-485).
 - **Neutron** — sélectionnez la composition isotopique pour le calcul de la longueur de diffusion élastique des neutrons. Vous pouvez choisir `Natural isotope abundance` (abondance isotopique naturelle) ou `Custom isotope abundance` (réglage personnalisé).

@@ -32,5 +32,5 @@ In **Origin shift**, you can shift the origin position using preset buttons or a
 Set the valence and isotopic composition used when calculating the atomic scattering factor.
 
 - **X-ray** — choose the valence used to calculate the elastic atomic scattering factor for X-rays. The parameters are based on *International Tables for Crystallography volume C*.
-- **Electron** — choose the valence for the elastic atomic scattering factor for electron beams. The parameters are based on Peng (1998, *Acta Cryst.* A54, 481-485).
+- **Electron** — choose the valence for the elastic atomic scattering factor for electron beams. Neutral atoms use Kirkland (2010, *Advanced Computing in Electron Microscopy*), and ions use Peng (1998, *Acta Cryst.* A54, 481-485).
 - **Neutron** — choose the isotopic composition for calculating the elastic neutron scattering length. You can choose `Natural isotope abundance` or `Custom isotope abundance`.

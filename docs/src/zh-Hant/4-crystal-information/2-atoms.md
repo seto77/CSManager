@@ -32,5 +32,5 @@
 設定計算原子散射因子時的價數與同位素組成。
 
 - **X-ray** — 選擇計算 X 光彈性原子散射因子時所用的價數。參數依據 *International Tables for Crystallography volume C*。
-- **Electron** — 選擇電子束彈性原子散射因子的價數。參數依據 Peng (1998, *Acta Cryst.* A54, 481-485)。
+- **Electron** — 選擇電子束彈性原子散射因子的價數。中性原子使用 Kirkland (2010, *Advanced Computing in Electron Microscopy*)，離子使用 Peng (1998, *Acta Cryst.* A54, 481-485)。
 - **Neutron** — 選擇計算中子彈性散射長度的同位素組成。可選擇 `Natural isotope abundance`（天然存在比）或 `Custom isotope abundance`（自訂設定）。

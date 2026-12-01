@@ -23,7 +23,7 @@ Na parte superior, são exibidas informações comuns, como o nome do cristal (`
 Ao clicar com o botão direito em uma área vazia do controle, é possível realizar as seguintes operações.
 
 - `Importar de CIF ou AMC...` — importa a estrutura cristalina nos formatos CIF / AMC.
-- `Exportar para CIF` — exporta o cristal atual no formato CIF.
+- `Exportar para CIF...` — exporta o cristal atual no formato CIF.
 - `Send this crystal to other software` — envia o cristal selecionado para o PDIndexer, o ReciPro ou outros softwares.
 - `Informação de simetria` — abre uma janela com detalhes sobre a simetria (número sequencial do grupo espacial, grupo de Laue e grupo pontual, regras de aparição, posições de Wyckoff, cálculos geométricos de planos do cristal e eixos de zona etc.).
 - `Reverter constantes de célula` — restaura as constantes de célula aos valores existentes logo após o carregamento.

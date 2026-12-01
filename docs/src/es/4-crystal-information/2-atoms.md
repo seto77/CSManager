@@ -32,5 +32,5 @@ En **Origin shift** puede desplazar la posición del origen con los botones pred
 Configura la valencia y la composición isotópica que se usan al calcular el factor de dispersión atómica.
 
 - **X-ray** — Selecciona la valencia que se usa para calcular el factor de dispersión atómica elástica frente a los rayos X. Los parámetros se basan en *International Tables for Crystallography volume C*.
-- **Electron** — Selecciona la valencia del factor de dispersión atómica elástica frente al haz de electrones. Los parámetros se basan en Peng (1998, *Acta Cryst.* A54, 481-485).
+- **Electron** — Selecciona la valencia del factor de dispersión atómica elástica frente al haz de electrones. Los átomos neutros usan Kirkland (2010, *Advanced Computing in Electron Microscopy*) y los iones, Peng (1998, *Acta Cryst.* A54, 481-485).
 - **Neutron** — Selecciona la composición isotópica para calcular la longitud de dispersión elástica de neutrones. Puede elegir `Natural isotope abundance` (abundancia isotópica natural) o `Custom isotope abundance` (configuración personalizada).

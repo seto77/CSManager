@@ -5,7 +5,7 @@ La lectura y el guardado de las bases de datos se realizan desde el menú `Archi
 ## Bases de datos estándar
 
 - `Leer base de datos AMCSD (### cristales)` — Lee la base de datos AMCSD proporcionada por la Mineralogical Society of America (MSA). Contiene unas 20 000 estructuras cristalinas y, al venir incluida en el archivo de instalación, no es necesario descargarla por separado. El menú muestra el número de registros actuales. Si en `Opciones` ha activado «Leer base de datos AMCSD en el próximo inicio», se cargará automáticamente al arrancar.
-- `Leer base de datos COD (### cristales)` — Lee la base de datos cristalográfica proporcionada por la Crystallography Open Database (COD). Contiene más de 500 000 estructuras cristalinas y, debido a su gran tamaño de archivo (más de 800 MB), no viene incluida. En la primera lectura se descarga automáticamente de Internet y, a partir de entonces, se lee el archivo ya descargado.
+- `Leer base de datos COD (### cristales)` — Lee la base de datos cristalográfica proporcionada por la Crystallography Open Database (COD). Contiene más de 500 000 estructuras cristalinas y, debido a su gran tamaño de archivo (más de 800 MB), no viene incluida. Al leerla, se descarga automáticamente de Internet si falta localmente o no es la más reciente; en caso contrario, se lee el archivo ya descargado.
 
 ## Bases de datos personalizadas
 

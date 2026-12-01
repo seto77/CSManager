@@ -272,6 +272,8 @@ public partial class FormMain : Form
     /// <param name="message"></param>
     private void crystalDatabaseControl_ProgressChanged(object sender, double progress, string message)
     {
+        if (message.StartsWith("Total loading time", StringComparison.Ordinal)) // 261202Cl 追加: 読み込みの終わり
+            ShowSelectedCrystal();
         if (skipProgressEvent) return;
         try
         {
@@ -286,6 +288,8 @@ public partial class FormMain : Form
 
     private void SearchCrystalControl_ProgressChanged(object sender, double progress, string message)
     {
+        if (message.StartsWith("Completion of search", StringComparison.Ordinal) || message.StartsWith("Search failed", StringComparison.Ordinal)) // 261202Cl 追加: 検索の終わり
+            ShowSelectedCrystal();
         if (skipProgressEvent) return;
         try
         {
@@ -527,7 +531,8 @@ public partial class FormMain : Form
                 try
                 {
                     var lines = records[i].AMC_File_Contents.Split(["\r\n", "\n"], StringSplitOptions.None);
-                    c2Array[i] = ConvertCrystalData.ConvertFromAmc(lines);
+                    // c2Array[i] = ConvertCrystalData.ConvertFromAmc(lines); // 261202Cl 変更前
+                    _ = ConvertCrystalData.ConvertFromAmc(lines); // 261202Cl 変更: 失敗を追うためだけに変換する (表には入れない)
 
                 }
                 catch { }
@@ -743,6 +748,15 @@ public partial class FormMain : Form
     #endregion
 
     #region crystalDatabaseControlからの結晶変更イベント
+    /// <summary>261202Cl 追加: 編集欄を、データベースの選択行に合わせる。読み込みの終わりと、検索のやり直しの終わりに呼ぶ。
+    /// 共有ライブラリ (Controls 59ad376) が、その間は CrystalChanged を出さなくなったので、合わせないと編集欄が前の結晶のまま残り、「入れ替え」が別の行を上書きする。
+    /// 利用者が選んだのではないので、クリップボードへは送らない</summary>
+    private void ShowSelectedCrystal()
+    {
+        if (crystalDatabaseControl.Crystal is { } c)
+            crystalControl.Crystal = c;
+    }
+
     private void crystalDatabaseControl_CrystalChanged(object sender, EventArgs e)
     {
         var c = crystalDatabaseControl.Crystal;

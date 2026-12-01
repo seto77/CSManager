@@ -20,7 +20,7 @@ The application ships with an AMCSD database, can download and load COD on deman
 ## Database Coverage
 
 - AMCSD is bundled with the application and can be loaded automatically at startup.
-- COD is available as an optional on-demand download the first time you enable it.
+- COD is available as an optional on-demand download: it is downloaded when you enable it if the local copy is missing or is not the latest.
 - The databases updated on 2026-11-05 contain `21,588` AMCSD entries and `534,898` COD entries.
 
 ## Installation

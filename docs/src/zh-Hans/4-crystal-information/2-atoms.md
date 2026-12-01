@@ -32,5 +32,5 @@
 设置计算原子散射因子时所用的价态和同位素组成。
 
 - **X-ray** — 选择计算 X 射线弹性原子散射因子时所用的价态。参数基于 *International Tables for Crystallography volume C*。
-- **Electron** — 选择电子束弹性原子散射因子的价态。参数基于 Peng (1998, *Acta Cryst.* A54, 481-485)。
+- **Electron** — 选择电子束弹性原子散射因子的价态。中性原子使用 Kirkland (2010, *Advanced Computing in Electron Microscopy*)，离子使用 Peng (1998, *Acta Cryst.* A54, 481-485)。
 - **Neutron** — 选择计算中子弹性散射长度的同位素组成。可选择 `Natural isotope abundance`（天然丰度）或 `Custom isotope abundance`（自定义设置）。

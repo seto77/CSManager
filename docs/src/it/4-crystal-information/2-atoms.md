@@ -32,5 +32,5 @@ In **Origin shift** è possibile spostare la posizione dell'origine tramite i pu
 Imposta la valenza e la composizione isotopica utilizzate nel calcolo del fattore di diffusione atomico.
 
 - **X-ray** — seleziona la valenza utilizzata nel calcolo del fattore di diffusione atomico elastico per i raggi X. I parametri si basano su *International Tables for Crystallography volume C*.
-- **Electron** — seleziona la valenza per il fattore di diffusione atomico elastico per i fasci di elettroni. I parametri si basano su Peng (1998, *Acta Cryst.* A54, 481-485).
+- **Electron** — seleziona la valenza per il fattore di diffusione atomico elastico per i fasci di elettroni. Gli atomi neutri usano Kirkland (2010, *Advanced Computing in Electron Microscopy*) e gli ioni Peng (1998, *Acta Cryst.* A54, 481-485).
 - **Neutron** — seleziona la composizione isotopica per il calcolo della lunghezza di diffusione elastica dei neutroni. È possibile scegliere `Natural isotope abundance` (abbondanza isotopica naturale) oppure `Custom isotope abundance` (impostazione personalizzata).

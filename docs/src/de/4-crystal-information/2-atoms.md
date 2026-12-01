@@ -32,5 +32,5 @@ Unter **Origin shift** können Sie die Ursprungsposition mit Voreinstellungstast
 Hier stellen Sie die Wertigkeit und die Isotopenzusammensetzung ein, die bei der Berechnung des atomaren Streufaktors verwendet werden.
 
 - **X-ray** — wählen Sie die Wertigkeit, die zur Berechnung des elastischen atomaren Streufaktors für Röntgenstrahlen verwendet wird. Die Parameter beruhen auf *International Tables for Crystallography volume C*.
-- **Electron** — wählen Sie die Wertigkeit für den elastischen atomaren Streufaktor für Elektronenstrahlen. Die Parameter beruhen auf Peng (1998, *Acta Cryst.* A54, 481-485).
+- **Electron** — wählen Sie die Wertigkeit für den elastischen atomaren Streufaktor für Elektronenstrahlen. Neutrale Atome verwenden Kirkland (2010, *Advanced Computing in Electron Microscopy*), Ionen Peng (1998, *Acta Cryst.* A54, 481-485).
 - **Neutron** — wählen Sie die Isotopenzusammensetzung zur Berechnung der elastischen Streulänge für Neutronen. Sie können `Natural isotope abundance` (natürliche Häufigkeit) oder `Custom isotope abundance` (benutzerdefiniert) wählen.

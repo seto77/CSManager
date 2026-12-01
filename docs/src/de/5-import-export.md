@@ -12,5 +12,5 @@ CIF ist das Standardformat der International Union of Crystallography (IUCr), AM
 
 ## Export
 
-- Wenn Sie mit der rechten Maustaste auf die [Kristallinformationen](4-crystal-information/index.md) klicken und `Als CIF exportieren` wählen, können Sie den aktuellen Kristall im CIF-Format exportieren.
+- Wenn Sie mit der rechten Maustaste auf die [Kristallinformationen](4-crystal-information/index.md) klicken und `Als CIF exportieren...` wählen, können Sie den aktuellen Kristall im CIF-Format exportieren.
 - Um die gesamte Datenbank zu speichern, verwenden Sie `Datenbank speichern` im Menü `Datei` (siehe [Datenbank laden](1-database-loading.md)).

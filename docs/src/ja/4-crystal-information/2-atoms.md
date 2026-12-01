@@ -32,5 +32,5 @@
 原子散乱因子を計算する際の価数や同位体組成を設定します。
 
 - **X-ray** — X 線に対する弾性原子散乱因子の計算に用いる価数を選択します。パラメータは *International Tables for Crystallography volume C* に基づきます。
-- **Electron** — 電子線に対する弾性原子散乱因子の価数を選択します。パラメータは Peng (1998, *Acta Cryst.* A54, 481-485) に基づきます。
+- **Electron** — 電子線に対する弾性原子散乱因子の価数を選択します。中性原子には Kirkland (2010, *Advanced Computing in Electron Microscopy*)、イオンには Peng (1998, *Acta Cryst.* A54, 481-485) を使います。
 - **Neutron** — 中性子の弾性散乱長を計算する同位体組成を選択します。`Natural isotope abundance`（天然存在比）または `Custom isotope abundance`（任意設定）を選べます。

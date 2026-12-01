@@ -5,7 +5,7 @@ O carregamento e o salvamento do banco de dados são feitos pelo menu `Arquivo`.
 ## Bancos de dados padrão
 
 - `Ler banco de dados AMCSD (### cristais)` — carrega o banco de dados AMCSD fornecido pela Mineralogical Society of America (MSA). Contém cerca de 20 mil estruturas cristalinas e está incluído no arquivo de instalação, dispensando download separado. O número atual de registros é exibido no menu. Se a opção "Ler banco de dados AMCSD na próxima inicialização" estiver ativada em `Opções`, ele será carregado automaticamente na inicialização.
-- `Ler banco de dados COD (### cristais)` — carrega o banco de dados de cristais fornecido pelo Crystallography Open Database (COD). Contém mais de 500 mil estruturas cristalinas e, por ter um tamanho de arquivo grande (mais de 800 MB), não está incluído. No primeiro carregamento, ele é baixado automaticamente da internet e, nas vezes seguintes, o arquivo já baixado é carregado.
+- `Ler banco de dados COD (### cristais)` — carrega o banco de dados de cristais fornecido pelo Crystallography Open Database (COD). Contém mais de 500 mil estruturas cristalinas e, por ter um tamanho de arquivo grande (mais de 800 MB), não está incluído. Ao carregar, ele é baixado automaticamente da internet se estiver ausente localmente ou não for o mais recente; caso contrário, o arquivo já baixado é carregado.
 
 ## Bancos de dados personalizados
 

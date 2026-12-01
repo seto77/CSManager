@@ -32,5 +32,5 @@ Em **Origin shift**, é possível deslocar a posição da origem com botões de 
 Configura a valência e a composição isotópica usadas no cálculo do fator de dispersão atômico.
 
 - **X-ray** — seleciona a valência usada no cálculo do fator de dispersão atômico elástico para raios X. Os parâmetros baseiam-se em *International Tables for Crystallography volume C*.
-- **Electron** — seleciona a valência do fator de dispersão atômico elástico para feixe de elétrons. Os parâmetros baseiam-se em Peng (1998, *Acta Cryst.* A54, 481-485).
+- **Electron** — seleciona a valência do fator de dispersão atômico elástico para feixe de elétrons. Os átomos neutros usam Kirkland (2010, *Advanced Computing in Electron Microscopy*) e os íons, Peng (1998, *Acta Cryst.* A54, 481-485).
 - **Neutron** — seleciona a composição isotópica para calcular o comprimento de espalhamento elástico de nêutrons. É possível escolher `Natural isotope abundance` (abundância isotópica natural) ou `Custom isotope abundance` (definição personalizada).

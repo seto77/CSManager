@@ -5,7 +5,7 @@ Il caricamento e il salvataggio del database si effettuano dal menu `File`.
 ## Database standard
 
 - `Leggi database AMCSD (### cristalli)` — carica il database AMCSD fornito dalla Mineralogical Society of America (MSA). Contiene circa 20.000 strutture cristalline ed è incluso nel file di installazione, quindi non è necessario alcun download separato. Il menu indica il numero di voci attualmente disponibili. Se in `Opzioni` è attivata l'opzione «Leggi database AMCSD al prossimo avvio», il database viene caricato automaticamente all'avvio.
-- `Leggi database COD (### cristalli)` — carica il database cristallino fornito dal Crystallography Open Database (COD). Contiene oltre 500.000 strutture cristalline e, a causa delle dimensioni elevate del file (oltre 800 MB), non è incluso. Al primo caricamento viene scaricato automaticamente da Internet; nei caricamenti successivi viene letto il file già scaricato.
+- `Leggi database COD (### cristalli)` — carica il database cristallino fornito dal Crystallography Open Database (COD). Contiene oltre 500.000 strutture cristalline e, a causa delle dimensioni elevate del file (oltre 800 MB), non è incluso. Al caricamento viene scaricato automaticamente da Internet se manca in locale o non è aggiornato; altrimenti viene letto il file già scaricato.
 
 ## Database personalizzati
 

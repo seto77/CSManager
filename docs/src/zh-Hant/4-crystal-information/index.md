@@ -23,7 +23,7 @@ title: 晶體資訊
 在控制項的空白處按右鍵，可進行下列操作。
 
 - `從 CIF 或 AMC 匯入...` — 以 CIF / AMC 格式匯入晶體結構。
-- `匯出為 CIF` — 將目前的晶體以 CIF 格式輸出。
+- `匯出為 CIF...` — 將目前的晶體以 CIF 格式輸出。
 - `Send this crystal to other software` — 將所選晶體傳送至 PDIndexer 或 ReciPro 等。
 - `對稱性資訊` — 開啟與對稱性相關的詳細視窗（空間群的流水編號、勞厄群與點群、出現法則、Wyckoff position、晶面與晶帶軸的幾何計算等）。
 - `還原晶胞常數` — 將晶胞參數還原為剛讀入時的值。

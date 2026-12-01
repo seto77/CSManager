@@ -23,7 +23,7 @@ The top shows common information such as the crystal name (`Name`) and chemical 
 Right-clicking a blank part of the control lets you perform the following operations.
 
 - `Import from CIF or AMC...` — imports a crystal structure in CIF / AMC format.
-- `Export to CIF` — writes out the current crystal in CIF format.
+- `Export as CIF...` — writes out the current crystal in CIF format.
 - `Send this crystal to other software` — sends the selected crystal to software such as PDIndexer or ReciPro.
 - `Symmetry Information` — opens a detailed window about symmetry (space-group serial number, Laue group / point group, presence rules, Wyckoff positions, geometric calculations for crystal planes and zone axes, and so on).
 - `Revert cell constants` — restores the cell constants to the values they had just after loading.

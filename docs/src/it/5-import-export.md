@@ -12,5 +12,5 @@ CIF è il formato standard dell'Unione Internazionale di Cristallografia (IUCr),
 
 ## Esportazione
 
-- Facendo clic con il tasto destro sulle [Informazioni sul cristallo](4-crystal-information/index.md) e scegliendo `Esporta in CIF`, è possibile esportare il cristallo corrente in formato CIF.
+- Facendo clic con il tasto destro sulle [Informazioni sul cristallo](4-crystal-information/index.md) e scegliendo `Esporta in CIF...`, è possibile esportare il cristallo corrente in formato CIF.
 - Per salvare l'intero database, utilizzare `Salva database` nel menu `File` (vedere [Caricamento del database](1-database-loading.md)).

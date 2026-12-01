@@ -23,7 +23,7 @@ Ganz oben werden allgemeine Informationen wie der Kristallname (`Name`) und die 
 Wenn Sie mit der rechten Maustaste auf einen leeren Bereich des Steuerelements klicken, stehen folgende Funktionen zur Verfügung.
 
 - `Aus CIF oder AMC importieren...` — importiert eine Kristallstruktur im CIF- oder AMC-Format.
-- `Als CIF exportieren` — exportiert den aktuellen Kristall im CIF-Format.
+- `Als CIF exportieren...` — exportiert den aktuellen Kristall im CIF-Format.
 - `Send this crystal to other software` — sendet den ausgewählten Kristall an PDIndexer, ReciPro usw.
 - `Symmetrieinformation` — öffnet ein Detailfenster zur Symmetrie (Raumgruppen-Nummer, Laue- und Punktgruppe, Auslöschungsregeln, Wyckoff-Position, geometrische Berechnungen von Kristallebenen und Zonenachsen usw.).
 - `Gitterkonstanten zurücksetzen` — setzt die Gitterkonstanten auf die Werte unmittelbar nach dem Laden zurück.

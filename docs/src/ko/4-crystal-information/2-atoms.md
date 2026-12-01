@@ -32,5 +32,5 @@
 원자 산란 인자를 계산할 때의 가수나 동위원소 조성을 설정합니다.
 
 - **X-ray** — X선에 대한 탄성 원자 산란 인자의 계산에 사용하는 가수를 선택합니다. 파라미터는 *International Tables for Crystallography volume C*에 기반합니다.
-- **Electron** — 전자선에 대한 탄성 원자 산란 인자의 가수를 선택합니다. 파라미터는 Peng (1998, *Acta Cryst.* A54, 481-485)에 기반합니다.
+- **Electron** — 전자선에 대한 탄성 원자 산란 인자의 가수를 선택합니다. 중성 원자에는 Kirkland (2010, *Advanced Computing in Electron Microscopy*)를, 이온에는 Peng (1998, *Acta Cryst.* A54, 481-485)를 사용합니다.
 - **Neutron** — 중성자의 탄성 산란 길이를 계산하는 동위원소 조성을 선택합니다. `Natural isotope abundance`(천연 존재비) 또는 `Custom isotope abundance`(임의 설정)를 선택할 수 있습니다.

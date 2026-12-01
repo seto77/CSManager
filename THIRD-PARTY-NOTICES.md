@@ -22,7 +22,7 @@ These ship as managed assemblies inside the MSI (through the CSManager publish o
 |------|---------|---------|-----------------------|--------------|---------|----------------------|-------|
 | CsvHelper | 34.0.0 | CSV read/write (AMCSD CSV import / maintenance utilities) | Bundled (DLL) | https://github.com/JoshClose/CsvHelper | Dual: MS-PL OR Apache-2.0 (the consumer may choose either) | No (third-party) | CSManager-specific dependency (declared in `CSManager.csproj`). |
 | MathNet.Numerics | 6.0.0-beta2 | Numerical / scientific computing | Bundled (DLL) | https://numerics.mathdotnet.com/ | MIT | No (third-party) | Pre-release (beta) version. From the shared Crystallography libraries. |
-| MemoryPack(.Core) | 1.21.4 | Zero-encoding binary serializer (Cysharp) | Bundled (DLL) | https://github.com/Cysharp/MemoryPack | MIT | No (third-party) | Used by Crystallography (`.cdb4` crystal-database serialization). |
+| MemoryPack(.Core) | 1.22.0 | Zero-encoding binary serializer (Cysharp) | Bundled (DLL) | https://github.com/Cysharp/MemoryPack | MIT | No (third-party) | Used by Crystallography (`.cdb4` crystal-database serialization). |
 | PureHDF | 2.2.0 | Pure C# HDF5 reader/writer | Bundled (DLL) | https://github.com/Apollo3zehn/PureHDF | MIT | No (third-party) | From the shared Crystallography library. |
 | IronPython (+ .Modules / .SQLite / .Wpf) | 3.4.2 | Python implementation for .NET (macro engine) | Bundled (DLLs) | https://github.com/IronLanguages/ironpython3 | Apache-2.0 | No (third-party) | 3.x is Apache-2.0; include the `NOTICE` + Apache-2.0 text. Pulls in `Mono.Unix.dll` (MIT, from the Mono project). |
 | Mono.Unix | 7.1.0-final.1.21458.1 | POSIX interop (transitive via IronPython) | Bundled (DLL) | https://github.com/mono/mono | MIT | No (third-party) | Version from the resolved NuGet dependency graph. |
@@ -30,7 +30,7 @@ These ship as managed assemblies inside the MSI (through the CSManager publish o
 | WpfMath | 2.1.0 | WPF LaTeX math rendering | Bundled (DLL) | https://github.com/ForNeVeR/wpf-math | MIT | No (third-party) | From Crystallography.Controls. Ships `XamlMath.Shared.dll` (its support library, MIT). |
 | System.Numerics.Tensors | 11.0.0 | SIMD-accelerated span math (`TensorPrimitives`) | Bundled (DLL) | https://github.com/dotnet/runtime | MIT | No (third-party) | Microsoft official package. From the shared Crystallography library (replaced SimdLinq / ZLinq, 261111Cl). |
 
-Target framework: `net10.0-windows`. The .NET runtime itself is framework-dependent in the MSI (requires the .NET Desktop Runtime 10) and self-contained in the portable ZIP packages (the runtime files are bundled, under the .NET Library license / MIT, and are not re-signed by CSManager).
+Target framework: `net11.0-windows`. The .NET runtime itself is framework-dependent in the MSI (requires the .NET Desktop Runtime 11) and self-contained in the portable ZIP packages (the runtime files are bundled, under the .NET Library license / MIT, and are not re-signed by CSManager).
 
 ## Bundled and downloaded crystallographic data
 
@@ -51,7 +51,7 @@ Target framework: `net10.0-windows`. The .NET runtime itself is framework-depend
 | Item | Detail |
 |------|--------|
 | Name | Crystallography Open Database (COD) |
-| Bundled or downloaded | **Downloaded on first use**, NOT bundled (534,898 structures; 2026-11-05 database update, ~889.6 MB across 24 data files). Same `.cdb4` format as AMCSD, re-packaged by the author. |
+| Bundled or downloaded | **Downloaded on first use**, NOT bundled (534,955 structures; 2026-12-02 database update, ~967.9 MB across 26 data files). Same `.cdb4` format as AMCSD, re-packaged by the author. |
 | Download source | **This repository's own mirror**: `https://github.com/seto77/CSManager/raw/master/COD/` (CSManager is the COD mirror that its sibling apps also use). |
 | Upstream URL | https://www.crystallography.net/cod/ |
 | License | COD data are released to the **public domain** / open terms; redistribution is **permitted**. This repository (`seto77/CSManager`) hosts the COD mirror that CSManager and its sibling apps (ReciPro, PDIndexer) download from. |
@@ -64,7 +64,7 @@ Target framework: `net10.0-windows`. The .NET runtime itself is framework-depend
 Factual/public-domain reference data are compiled into the shared `Crystallography` library source (the same core library used by ReciPro) and attributed by citation:
 
 - X-ray atomic scattering factors — Waasmaier & Kirfel (1995) *Acta Cryst.* **A51**, 416-431 (plus analytic RHF/HF forms).
-- Electron scattering factors — Peng et al. (1996, 1998).
+- Electron scattering factors — Kirkland (2010) for neutral atoms; Peng et al. (1996, 1998) for ions.
 - Neutron coherent scattering lengths — `periodictable` neutron table, reproduced from Rauch, H. & Waschkowski, W. (2003), "Neutron Scattering Lengths" in *ILL Neutron Data Booklet* (2nd ed.).
 - X-ray mass / linear absorption coefficients — NIST FFAST (Chantler), public-domain US-government data.
 - Elastic electron-scattering sampler — NIST Electron Elastic-Scattering Cross-Section Database (SRD 64). `TODO: confirm` exact SRD citation.

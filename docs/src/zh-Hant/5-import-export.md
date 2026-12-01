@@ -12,5 +12,5 @@ CIF 是國際結晶學聯合會 (IUCr) 的標準格式，AMC 是美國礦物學�
 
 ## 匯出
 
-- 在 [晶體資訊](4-crystal-information/index.md) 上按右鍵並選擇 `匯出為 CIF`，即可將目前的晶體以 CIF 格式輸出。
+- 在 [晶體資訊](4-crystal-information/index.md) 上按右鍵並選擇 `匯出為 CIF...`，即可將目前的晶體以 CIF 格式輸出。
 - 若要儲存整個資料庫，請使用 `檔案` 選單的 `儲存資料庫`（請參閱 [資料庫讀取](1-database-loading.md)）。

@@ -5,7 +5,7 @@ Le chargement et l'enregistrement des bases de données s'effectuent depuis le m
 ## Bases de données standard
 
 - `Lire la base AMCSD (### cristaux)` — charge la base AMCSD fournie par la Mineralogical Society of America (MSA). Elle contient environ 20 000 structures cristallines et, étant incluse dans le fichier d'installation, aucun téléchargement séparé n'est nécessaire. Le menu indique le nombre d'entrées actuellement disponibles. Si l'option « Lire la base AMCSD au prochain démarrage » est activée dans `Options`, elle est chargée automatiquement au lancement.
-- `Lire la base COD (### cristaux)` — charge la base cristalline fournie par la Crystallography Open Database (COD). Elle contient plus de 500 000 structures cristallines et n'est pas incluse en raison de la taille importante du fichier (plus de 800 Mo). Lors du premier chargement, elle est téléchargée automatiquement depuis Internet ; lors des chargements suivants, le fichier déjà téléchargé est utilisé.
+- `Lire la base COD (### cristaux)` — charge la base cristalline fournie par la Crystallography Open Database (COD). Elle contient plus de 500 000 structures cristallines et n'est pas incluse en raison de la taille importante du fichier (plus de 800 Mo). Lors du chargement, elle est téléchargée automatiquement depuis Internet si elle est absente localement ou n'est pas à jour ; sinon, le fichier déjà téléchargé est utilisé.
 
 ## Bases de données personnalisées
 
