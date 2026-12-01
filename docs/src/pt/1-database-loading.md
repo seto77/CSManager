@@ -9,8 +9,8 @@ O carregamento e o salvamento do banco de dados são feitos pelo menu `Arquivo`.
 
 ## Bancos de dados personalizados
 
-- `Ler banco de dados` — abre qualquer arquivo de banco de dados do CSManager (`*.cdb3`).
-- `Salvar banco de dados` — salva o banco de dados atual no formato `*.cdb3`.
+- `Ler banco de dados` — abre qualquer arquivo de banco de dados do CSManager (`*.cdb4`).
+- `Salvar banco de dados` — salva o banco de dados atual no formato `*.cdb4`.
 - `Limpar banco de dados` — limpa os dados já carregados. O arquivo de banco de dados em si não é excluído.
 
 Ao usar o AMCSD ou o COD diretamente, raramente haverá necessidade de usar `Ler banco de dados` / `Salvar banco de dados`.

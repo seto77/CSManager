@@ -9,8 +9,8 @@ La lectura y el guardado de las bases de datos se realizan desde el menú `Archi
 
 ## Bases de datos personalizadas
 
-- `Leer base de datos` — Abre cualquier archivo de base de datos de CSManager (`*.cdb3`).
-- `Guardar base de datos` — Guarda la base de datos actual en formato `*.cdb3`.
+- `Leer base de datos` — Abre cualquier archivo de base de datos de CSManager (`*.cdb4`).
+- `Guardar base de datos` — Guarda la base de datos actual en formato `*.cdb4`.
 - `Borrar base de datos` — Borra los datos ya cargados. El archivo de base de datos en sí no se elimina.
 
 Si utiliza AMCSD o COD tal cual, apenas tendrá ocasión de usar `Leer base de datos` / `Guardar base de datos`.

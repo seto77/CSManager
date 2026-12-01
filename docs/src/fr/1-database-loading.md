@@ -9,8 +9,8 @@ Le chargement et l'enregistrement des bases de données s'effectuent depuis le m
 
 ## Bases de données personnalisées
 
-- `Lire la base de données` — ouvre n'importe quel fichier de base de données CSManager (`*.cdb3`).
-- `Enregistrer la base de données` — enregistre la base de données actuelle au format `*.cdb3`.
+- `Lire la base de données` — ouvre n'importe quel fichier de base de données CSManager (`*.cdb4`).
+- `Enregistrer la base de données` — enregistre la base de données actuelle au format `*.cdb4`.
 - `Effacer la base de données` — efface les données déjà chargées. Le fichier de base de données lui-même n'est pas supprimé.
 
 Si vous utilisez AMCSD ou COD telles quelles, vous aurez rarement l'occasion d'utiliser `Lire la base de données` / `Enregistrer la base de données`.

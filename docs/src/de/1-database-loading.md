@@ -9,8 +9,8 @@ Das Laden und Speichern von Datenbanken erfolgt über das Menü `Datei`.
 
 ## Benutzerdefinierte Datenbanken
 
-- `Datenbank laden` — öffnet eine beliebige CSManager-Datenbankdatei (`*.cdb3`).
-- `Datenbank speichern` — speichert die aktuelle Datenbank im Format `*.cdb3`.
+- `Datenbank laden` — öffnet eine beliebige CSManager-Datenbankdatei (`*.cdb4`).
+- `Datenbank speichern` — speichert die aktuelle Datenbank im Format `*.cdb4`.
 - `Datenbank leeren` — löscht die geladenen Daten. Die Datenbankdatei selbst wird dabei nicht gelöscht.
 
 Wenn Sie AMCSD oder COD unverändert verwenden, werden Sie `Datenbank laden` / `Datenbank speichern` nur selten benötigen.

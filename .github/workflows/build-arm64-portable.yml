@@ -108,7 +108,7 @@ jobs:
         shell: pwsh
         run: |
           $publishDir = "${{ steps.publish.outputs.dir }}"
-          foreach ($f in @("CSManager.exe", "coreclr.dll", "AMCSD.cdb3")) {
+          foreach ($f in @("CSManager.exe", "coreclr.dll", "AMCSD.cdb4")) {
             if (-not (Test-Path (Join-Path $publishDir $f))) { throw "Required file missing from arm64 publish output: $f" }
           }
           if (Test-Path (Join-Path $publishDir "glfw3.dll")) { throw "glfw3.dll leaked into arm64 publish (CSManager does not use GLFW)." }
@@ -157,7 +157,7 @@ jobs:
           if (Test-Path "$s\coreclr.dll") { throw "self-contained runtime leaked into framework-dependent staging" }
           if (Test-Path "$s\glfw3.dll") { throw "arm64 staging unexpectedly contains glfw3.dll (D-CS-2)" }
           if (-not (Test-Path "$s\CSManager.exe")) { throw "CSManager.exe missing from arm64 staging" }
-          if (-not (Test-Path "$s\AMCSD.cdb3")) { throw "AMCSD.cdb3 missing from arm64 staging" }
+          if (-not (Test-Path "$s\AMCSD.cdb4")) { throw "AMCSD.cdb4 missing from arm64 staging" }
           function Get-PEMachine([string]$path) {
             $b = [IO.File]::ReadAllBytes($path)
             return [BitConverter]::ToUInt16($b, [BitConverter]::ToInt32($b, 0x3C) + 4)

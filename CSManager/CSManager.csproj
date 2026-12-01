@@ -57,7 +57,7 @@
        </ItemGroup>
   -->
   <ItemGroup>
-    <Content Include="AMCSD.cdb3">
+    <Content Include="AMCSD.cdb4">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <!-- (261106Ch) Include dependency and dataset attribution in both MSI and portable distributions. -->

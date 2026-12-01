@@ -93,8 +93,10 @@ public partial class FormMain : Form
 
         //ユーザーパスにxmlファイルをコピー
         var appPath = Path.GetDirectoryName(Assembly.GetEntryAssembly().Location) + @"\";
-        if (File.Exists(appPath + "AMCSD.cdb3"))
-            File.Copy(appPath + "AMCSD.cdb3", UserAppDataPath + "AMCSD.cdb3", true);
+        // if (File.Exists(appPath + "AMCSD.cdb3")) // 261201Cl 変更前 (2 行)
+        //     File.Copy(appPath + "AMCSD.cdb3", UserAppDataPath + "AMCSD.cdb3", true);
+        if (File.Exists(appPath + "AMCSD.cdb4")) // 261201Cl 変更 (cdb4)
+            File.Copy(appPath + "AMCSD.cdb4", UserAppDataPath + "AMCSD.cdb4", true);
 
         //UserAppDataPathに空フォルダがあったら削除
         foreach (var dir in Directory.GetDirectories(UserAppDataPath))
@@ -311,7 +313,7 @@ public partial class FormMain : Form
         var dialog = new OpenFileDialog
         {
             //Filter = "Database File[*.cdb;*.cdb2;*.cdb2]|*.cdb;*.cdb2;*.cdb3",
-            Filter = "Database File[*.cdb3]|*.cdb3", // 261111Cl 変更: ReadDatabase が読めるのは .cdb3 だけ (.cdb / .cdb2 は選べても読み込まれなかった)
+            Filter = "Database File[*.cdb4]|*.cdb4", // 261201Cl 変更 (cdb4) // 261111Cl 変更: ReadDatabase が読めるのは .cdb3 だけ (.cdb / .cdb2 は選べても読み込まれなかった)
             Multiselect = true
         };
         if (dialog.ShowDialog() == DialogResult.OK)
@@ -332,7 +334,7 @@ public partial class FormMain : Form
     /// <param name="e"></param>
     private void saveDatabaseToolStripMenuItem_Click(object sender, EventArgs e)
     {
-        var dlg = new SaveFileDialog() { Filter = "Database File[*.cdb3]|*.cdb3" };
+        var dlg = new SaveFileDialog() { Filter = "Database File[*.cdb4]|*.cdb4" }; // 261201Cl 変更 (cdb4)
         if (dlg.ShowDialog() == DialogResult.OK)
             crystalDatabaseControl.SaveDatabase(dlg.FileName);
     }
@@ -504,13 +506,14 @@ public partial class FormMain : Form
                 c2Array[i] = ConvertCrystalData.ConvertFromAmc(lines);
                 if (c2Array[i] != null)
                 {
-                    (c2Array[i].d, c2Array[i].formula, c2Array[i].density) = GetPlanesFormulaDensity(c2Array[i]);
+                    (c2Array[i].lineD, c2Array[i].lineI, c2Array[i].formula, c2Array[i].density) = GetLinesFormulaDensity(c2Array[i]); // 261201Cl 変更 (cdb4)
                     c2Array[i].datatype = (byte)Crystal2.DataType.AMCSD;
                 }
                 else
                     throw new Exception("Failed to convert AMC data to Crystal2 object.");
             }
-            catch { lock (lockObj) failedFile.Add((i, records[i].database_code_amcsd)); }
+            // catch { lock (lockObj) failedFile.Add((i, records[i].database_code_amcsd)); } // 261201Cl 変更前
+            catch { c2Array[i] = null; lock (lockObj) failedFile.Add((i, records[i].database_code_amcsd)); } // 261201Cl 変更: 途中まで変換した結晶を表に入れない
         });
 
         //失敗ファイルを書き込む
@@ -574,19 +577,21 @@ public partial class FormMain : Form
     #endregion
 
     /// <summary>
-    /// Crystal2からdspacing, formula, densityを取得する
+    /// Crystal2から粉末回折線, formula, densityを取得する
     /// </summary>
     /// <param name="c2"></param>
     /// <returns></returns>
-    private static (float[] Dspacings, string Formula, float Density) GetPlanesFormulaDensity(Crystal2 c2)
+    // 261201Cl 変更前 (cdb4): private static (float[] Dspacings, string Formula, float Density) GetPlanesFormulaDensity(Crystal2 c2) … (c.GetDspacingList(0.154, 200), …)
+    private static (ushort[] LineD, byte[] LineI, string Formula, float Density) GetLinesFormulaDensity(Crystal2 c2)
     {
         if (c2.atoms.Count != 0)
         {
             var c = c2.ToCrystal();
-            return (c.GetDspacingList(0.154, 200), c.ChemicalFormulaSum, (float)c.Density);
+            var (d, i) = c.GetPowderLines();
+            return (d, i, c.ChemicalFormulaSum, (float)c.Density);
         }
         else
-            return (null, "", 0);
+            return (null, null, "", 0);
     }
 
     #region ImportAll フォルダ内に存在する全てのCIF,AMCファイルを取得し、データベースに書き込む
@@ -657,7 +662,7 @@ public partial class FormMain : Form
                 c2Array[j] = ConvertCrystalData.ConvertToCrystal2(fn[j]);
                 if (c2Array[j] != null)
                 {
-                    (c2Array[j].d, c2Array[j].formula, c2Array[j].density) = GetPlanesFormulaDensity(c2Array[j]);
+                    (c2Array[j].lineD, c2Array[j].lineI, c2Array[j].formula, c2Array[j].density) = GetLinesFormulaDensity(c2Array[j]); // 261201Cl 変更 (cdb4)
                     if (fn[j].EndsWith("cif"))
                         c2Array[j].datatype = (byte)Crystal2.DataType.COD;
                     else if(fn[j].EndsWith("amc"))
@@ -731,8 +736,9 @@ public partial class FormMain : Form
         for (int i = 0; i < cry.Length; i++)
         {
             cry[i].SetAxis();
-            crystalDatabaseControl.AddCrystal(Crystal2.FromCrystal(cry[i]));
+            // crystalDatabaseControl.AddCrystal(Crystal2.FromCrystal(cry[i])); // 261201Cl 変更前
         }
+        crystalDatabaseControl.AddCrystals(cry.Select(Crystal2.FromCrystal)); // 261201Cl 変更 (cdb4): まとめて足す (線を並列に作る)
     }
     #endregion
 
@@ -809,7 +815,7 @@ public partial class FormMain : Form
             if (fileName.Length == 1)
             {
                 //if (fileName[0].EndsWith("cdb"))
-                if (fileName[0].EndsWith(".cdb3", StringComparison.OrdinalIgnoreCase)) // 261111Cl バグ修正: "cdb" で終わるかだけを見ていたので .cdb3 を落としても何も起きなかった (ReadDatabase が読めるのは .cdb3 だけ)
+                if (fileName[0].EndsWith(".cdb4", StringComparison.OrdinalIgnoreCase)) // 261201Cl 変更 (cdb4) // 261111Cl バグ修正: "cdb" で終わるかだけを見ていたので .cdb3 を落としても何も起きなかった (ReadDatabase が読めるのは .cdb3 だけ)
                     crystalDatabaseControl.ReadDatabase(fileName[0]);
                 if (fileName[0].EndsWith("xml"))
                     readXml(fileName[0]);

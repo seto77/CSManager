@@ -9,8 +9,8 @@ Databases are read and saved from the `File` menu.
 
 ## Custom databases
 
-- `Read Database` — opens any CSManager database file (`*.cdb3`).
-- `Save Database` — saves the current database in `*.cdb3` format.
+- `Read Database` — opens any CSManager database file (`*.cdb4`).
+- `Save Database` — saves the current database in `*.cdb4` format.
 - `Clear Database` — clears the loaded data. The database file itself is not deleted.
 
 If you use AMCSD or COD as-is, you will rarely need to use `Read Database` / `Save Database`.

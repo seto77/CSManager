@@ -9,8 +9,8 @@ Il caricamento e il salvataggio del database si effettuano dal menu `File`.
 
 ## Database personalizzati
 
-- `Leggi database` — apre un qualsiasi file di database CSManager (`*.cdb3`).
-- `Salva database` — salva il database corrente in formato `*.cdb3`.
+- `Leggi database` — apre un qualsiasi file di database CSManager (`*.cdb4`).
+- `Salva database` — salva il database corrente in formato `*.cdb4`.
 - `Svuota database` — cancella i dati già caricati. Il file di database in sé non viene eliminato.
 
 Se si utilizza direttamente AMCSD o COD, raramente si avrà bisogno di usare `Leggi database` / `Salva database`.

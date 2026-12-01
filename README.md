@@ -12,7 +12,7 @@ The application ships with an AMCSD database, can download and load COD on deman
 - Browse results in a sortable database table with separate AMCSD/COD filters.
 - Inspect and edit the selected crystal, including symmetry, atom information, bonds/polyhedra, references, density, and formula-related data.
 - Import crystal data from `.cif`, `.amc`, PDIndexer `.xml`, and batch-import folders containing CIF/AMC files.
-- Save curated databases as `.cdb3` and open legacy database files such as `.cdb` and `.cdb2`.
+- Save curated databases as `.cdb4` and open them again (older `.cdb`, `.cdb2` and `.cdb3` files are not read).
 - Export the currently selected crystal as CIF.
 - Send crystal data to related software such as [PDIndexer](https://github.com/seto77/PDIndexer) and [ReciPro](https://github.com/seto77/ReciPro).
 - Switch the UI among multiple languages, open the online manual, and check for application updates.
@@ -42,14 +42,14 @@ For code-signing status and installer verification, see [Code signing policy](CO
 2. Load the default AMCSD database from the File menu, or enable COD if you want the larger public dataset
 3. Use the search panel to narrow the list by composition, reference, symmetry, cell constants, density, or d-spacing
 4. Select a record in the database table to inspect or edit the crystal
-5. Export the selected crystal as CIF or save your curated database as `.cdb3`
+5. Export the selected crystal as CIF or save your curated database as `.cdb4`
 
 ## Supported File Types
 
-- Database input: `.cdb`, `.cdb2`, `.cdb3`
+- Database input: `.cdb4`
 - Crystal input: `.cif`, `.amc`
 - Interop input: PDIndexer crystal data `.xml`
-- Database output: `.cdb3`
+- Database output: `.cdb4`
 - Crystal output: `.cif`
 
 The repository also contains maintenance utilities for AMCSD CSV import and bulk folder import of CIF/AMC files.

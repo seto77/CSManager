@@ -22,7 +22,7 @@ These ship as managed assemblies inside the MSI (through the CSManager publish o
 |------|---------|---------|-----------------------|--------------|---------|----------------------|-------|
 | CsvHelper | 34.0.0 | CSV read/write (AMCSD CSV import / maintenance utilities) | Bundled (DLL) | https://github.com/JoshClose/CsvHelper | Dual: MS-PL OR Apache-2.0 (the consumer may choose either) | No (third-party) | CSManager-specific dependency (declared in `CSManager.csproj`). |
 | MathNet.Numerics | 6.0.0-beta2 | Numerical / scientific computing | Bundled (DLL) | https://numerics.mathdotnet.com/ | MIT | No (third-party) | Pre-release (beta) version. From the shared Crystallography libraries. |
-| MemoryPack(.Core) | 1.21.4 | Zero-encoding binary serializer (Cysharp) | Bundled (DLL) | https://github.com/Cysharp/MemoryPack | MIT | No (third-party) | Used by Crystallography (`.cdb3` crystal-database serialization). |
+| MemoryPack(.Core) | 1.21.4 | Zero-encoding binary serializer (Cysharp) | Bundled (DLL) | https://github.com/Cysharp/MemoryPack | MIT | No (third-party) | Used by Crystallography (`.cdb4` crystal-database serialization). |
 | PureHDF | 2.2.0 | Pure C# HDF5 reader/writer | Bundled (DLL) | https://github.com/Apollo3zehn/PureHDF | MIT | No (third-party) | From the shared Crystallography library. |
 | IronPython (+ .Modules / .SQLite / .Wpf) | 3.4.2 | Python implementation for .NET (macro engine) | Bundled (DLLs) | https://github.com/IronLanguages/ironpython3 | Apache-2.0 | No (third-party) | 3.x is Apache-2.0; include the `NOTICE` + Apache-2.0 text. Pulls in `Mono.Unix.dll` (MIT, from the Mono project). |
 | Mono.Unix | 7.1.0-final.1.21458.1 | POSIX interop (transitive via IronPython) | Bundled (DLL) | https://github.com/mono/mono | MIT | No (third-party) | Version from the resolved NuGet dependency graph. |
@@ -39,19 +39,19 @@ Target framework: `net10.0-windows`. The .NET runtime itself is framework-depend
 | Item | Detail |
 |------|--------|
 | Name | American Mineralogist Crystal Structure Database (AMCSD) |
-| Bundled or downloaded | **Bundled** — `AMCSD.cdb3` (~5.6 MB; Brotli + MemoryPack compressed `.cdb3` format). Shipped via `CSManager.csproj` `<Content Include="AMCSD.cdb3">` and copied to the user app-data folder at startup. |
+| Bundled or downloaded | **Bundled** — `AMCSD.cdb4` (~7.5 MB; Brotli + MemoryPack compressed `.cdb4` format). Shipped via `CSManager.csproj` `<Content Include="AMCSD.cdb4">` and copied to the user app-data folder at startup. |
 | Content | 21,588 crystal structures (2026-11-05 database update; matches `Version.cs`). |
 | Upstream URL | http://rruff.geo.arizona.edu/AMS/amcsd.php |
 | Required citation | Downs, R. T. & Hall-Wallace, M. (2003). The American Mineralogist Crystal Structure Database. *American Mineralogist*, **88**, 247-250. |
 | Signed by CSManager? | N/A (data file, not code) — ships inside the installer. |
-| Redistribution status | **Permitted.** Redistribution permission was obtained from one of the AMCSD maintainers. The underlying crystal-structure data are scientific facts published in peer-reviewed journals and are openly distributed by AMCSD/RRUFF (e.g. https://www.rruff.net/). Attribution is provided via the Downs & Hall-Wallace (2003) citation. The `.cdb3` carries no embedded attribution; attribution is satisfied via this file (an in-app citation on the database window would further strengthen it). |
+| Redistribution status | **Permitted.** Redistribution permission was obtained from one of the AMCSD maintainers. The underlying crystal-structure data are scientific facts published in peer-reviewed journals and are openly distributed by AMCSD/RRUFF (e.g. https://www.rruff.net/). Attribution is provided via the Downs & Hall-Wallace (2003) citation. The `.cdb4` carries no embedded attribution; attribution is satisfied via this file (an in-app citation on the database window would further strengthen it). |
 
 ### COD (downloaded on first use)
 
 | Item | Detail |
 |------|--------|
 | Name | Crystallography Open Database (COD) |
-| Bundled or downloaded | **Downloaded on first use**, NOT bundled (534,898 structures; 2026-11-05 database update, ~889.6 MB across 24 data files). Same `.cdb3` format as AMCSD, re-packaged by the author. |
+| Bundled or downloaded | **Downloaded on first use**, NOT bundled (534,898 structures; 2026-11-05 database update, ~889.6 MB across 24 data files). Same `.cdb4` format as AMCSD, re-packaged by the author. |
 | Download source | **This repository's own mirror**: `https://github.com/seto77/CSManager/raw/master/COD/` (CSManager is the COD mirror that its sibling apps also use). |
 | Upstream URL | https://www.crystallography.net/cod/ |
 | License | COD data are released to the **public domain** / open terms; redistribution is **permitted**. This repository (`seto77/CSManager`) hosts the COD mirror that CSManager and its sibling apps (ReciPro, PDIndexer) download from. |
