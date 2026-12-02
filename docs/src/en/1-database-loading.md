@@ -4,7 +4,7 @@ Databases are read and saved from the `File` menu.
 
 ## Standard databases
 
-- `Read AMSCD Database (including ### crystals)` — reads the AMCSD database provided by the Mineralogical Society of America (MSA). It contains about 20,000 crystal structures, and since it is bundled with the installation file, no separate download is required. The menu shows the current number of entries. If "Read AMCSD Database on Next Boot" is enabled in `Option`, it is read automatically at startup.
+- `Read AMCSD Database (including ### crystals)` — reads the AMCSD database provided by the Mineralogical Society of America (MSA). It contains about 20,000 crystal structures, and since it is bundled with the installation file, no separate download is required. The menu shows the current number of entries. If "Read AMCSD Database on Next Boot" is enabled in `Option`, it is read automatically at startup.
 - `Read COD Database (including ### crystals)` — reads the crystal database provided by the Crystallography Open Database (COD). It contains more than 500,000 crystal structures and, because of its large file size (over 800 MB), it is not bundled. When you load it, it is downloaded automatically from the Internet if the local copy is missing or is not the latest; otherwise the downloaded file is read.
 
 ## Custom databases

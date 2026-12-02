@@ -434,7 +434,7 @@
     <value>392, 24</value>
   </data>
   <data name="toolStripMenuItemReadDefault1.Text" xml:space="preserve">
-    <value>Read AMSCD Database (including ### crystals)</value>
+    <value>Read AMCSD Database (including ### crystals)</value>
   </data>
   <data name="toolStripMenuItemReadDefault2.Size" type="System.Drawing.Size, System.Drawing">
     <value>392, 24</value>

@@ -10,7 +10,7 @@ CSManager itself is distributed under the MIT License. See `LICENSE.md`.
 
 ## Status of this document
 
-Last reviewed: 2026-11-06 (WiX / arm64 / portable-ZIP release line, v.1.913). The inventory below has been checked against the current project files, resolved NuGet dependencies, and release packaging workflow for `CSManager.csproj`. **AMCSD bulk redistribution is permitted (permission obtained from one of the AMCSD maintainers); COD is public-domain.** The data-attribution and citation details are aligned with the sibling project ReciPro (same core library and same author-hosted COD mirror). Items still requiring external verification are marked **`TODO: confirm`**.
+Last reviewed: 2026-12-02 (v.1.914 release preparation: cdb4 databases, .NET 11). The inventory below has been checked against the current project files, resolved NuGet dependencies, and release packaging workflow for `CSManager.csproj`. **AMCSD bulk redistribution is permitted (permission obtained from one of the AMCSD maintainers); COD is public-domain.** The data-attribution and citation details are aligned with the sibling project ReciPro (same core library and same author-hosted COD mirror). Items still requiring external verification are marked **`TODO: confirm`**.
 
 CSManager does **not** bundle any native libraries. Unlike its sibling ReciPro, CSManager has no OpenGL 3D views and does not call the in-house SIMD native library or xraylib, so `Crystallography.Native.dll`, `libxrl-11.dll`, and `glfw3.dll` are **not** shipped (`glfw3.dll`, pulled in transitively by OpenTK, is removed from the MSI and portable packages during the build).
 
@@ -24,7 +24,7 @@ These ship as managed assemblies inside the MSI (through the CSManager publish o
 | MathNet.Numerics | 6.0.0-beta2 | Numerical / scientific computing | Bundled (DLL) | https://numerics.mathdotnet.com/ | MIT | No (third-party) | Pre-release (beta) version. From the shared Crystallography libraries. |
 | MemoryPack(.Core) | 1.22.0 | Zero-encoding binary serializer (Cysharp) | Bundled (DLL) | https://github.com/Cysharp/MemoryPack | MIT | No (third-party) | Used by Crystallography (`.cdb4` crystal-database serialization). |
 | PureHDF | 2.2.0 | Pure C# HDF5 reader/writer | Bundled (DLL) | https://github.com/Apollo3zehn/PureHDF | MIT | No (third-party) | From the shared Crystallography library. |
-| IronPython (+ .Modules / .SQLite / .Wpf) | 3.4.2 | Python implementation for .NET (macro engine) | Bundled (DLLs) | https://github.com/IronLanguages/ironpython3 | Apache-2.0 | No (third-party) | 3.x is Apache-2.0; include the `NOTICE` + Apache-2.0 text. Pulls in `Mono.Unix.dll` (MIT, from the Mono project). |
+| IronPython (+ .Modules / .SQLite / .Wpf) | 3.4.2 | Python implementation for .NET (macro engine) | Bundled (DLLs) | https://github.com/IronLanguages/ironpython3 | Apache-2.0 | No (third-party) | 3.x is Apache-2.0; include the `NOTICE` + Apache-2.0 text. Pulls in `Mono.Unix.dll` (MIT, from the Mono project) and the Dynamic Language Runtime 1.3.5 (`Microsoft.Dynamic.dll`, `Microsoft.Scripting.dll`; Apache-2.0, https://github.com/IronLanguages/dlr). |
 | Mono.Unix | 7.1.0-final.1.21458.1 | POSIX interop (transitive via IronPython) | Bundled (DLL) | https://github.com/mono/mono | MIT | No (third-party) | Version from the resolved NuGet dependency graph. |
 | OpenTK | 4.9.4 | OpenGL/OpenAL/OpenCL bindings (managed only) | Bundled (managed DLLs only) | https://github.com/opentk/opentk | MIT | No (third-party) | From the shared libraries. **CSManager ships the managed OpenTK assemblies only; the native `glfw3.dll` is excluded** because CSManager has no 3D views (structure rendering moved to ReciPro). |
 | WpfMath | 2.1.0 | WPF LaTeX math rendering | Bundled (DLL) | https://github.com/ForNeVeR/wpf-math | MIT | No (third-party) | From Crystallography.Controls. Ships `XamlMath.Shared.dll` (its support library, MIT). |
@@ -40,18 +40,18 @@ Target framework: `net11.0-windows`. The .NET runtime itself is framework-depend
 |------|--------|
 | Name | American Mineralogist Crystal Structure Database (AMCSD) |
 | Bundled or downloaded | **Bundled** — `AMCSD.cdb4` (~7.5 MB; Brotli + MemoryPack compressed `.cdb4` format). Shipped via `CSManager.csproj` `<Content Include="AMCSD.cdb4">` and copied to the user app-data folder at startup. |
-| Content | 21,588 crystal structures (2026-11-05 database update; matches `Version.cs`). |
+| Content | 21,588 crystal structures (2026-12-02 database update in the `.cdb4` format; matches `Version.cs`). |
 | Upstream URL | http://rruff.geo.arizona.edu/AMS/amcsd.php |
 | Required citation | Downs, R. T. & Hall-Wallace, M. (2003). The American Mineralogist Crystal Structure Database. *American Mineralogist*, **88**, 247-250. |
 | Signed by CSManager? | N/A (data file, not code) — ships inside the installer. |
 | Redistribution status | **Permitted.** Redistribution permission was obtained from one of the AMCSD maintainers. The underlying crystal-structure data are scientific facts published in peer-reviewed journals and are openly distributed by AMCSD/RRUFF (e.g. https://www.rruff.net/). Attribution is provided via the Downs & Hall-Wallace (2003) citation. The `.cdb4` carries no embedded attribution; attribution is satisfied via this file (an in-app citation on the database window would further strengthen it). |
 
-### COD (downloaded on first use)
+### COD (downloaded on demand)
 
 | Item | Detail |
 |------|--------|
 | Name | Crystallography Open Database (COD) |
-| Bundled or downloaded | **Downloaded on first use**, NOT bundled (534,955 structures; 2026-12-02 database update, ~967.9 MB across 26 data files). Same `.cdb4` format as AMCSD, re-packaged by the author. |
+| Bundled or downloaded | **Downloaded on demand** (when the local copy is missing or is not the latest), NOT bundled (534,955 structures; 2026-12-02 database update, ~967.9 MB across 26 data files). Same `.cdb4` format as AMCSD, re-packaged by the author. |
 | Download source | **This repository's own mirror**: `https://github.com/seto77/CSManager/raw/master/COD/` (CSManager is the COD mirror that its sibling apps also use). |
 | Upstream URL | https://www.crystallography.net/cod/ |
 | License | COD data are released to the **public domain** / open terms; redistribution is **permitted**. This repository (`seto77/CSManager`) hosts the COD mirror that CSManager and its sibling apps (ReciPro, PDIndexer) download from. |

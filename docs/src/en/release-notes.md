@@ -12,15 +12,11 @@ This page describes what changed in each version of CSManager. The [release page
 
 The crystal databases use a new format (cdb4) that contains powder diffraction lines, and COD is downloaded again. CSManager now runs on .NET 11. Please update ReciPro, PDIndexer and IPAnalyzer together, because crystals cannot be passed between old and new versions.
 
-<!-- 公開の前: 負の原子変位パラメータの直し (Crystallography 2912e08 と作り直した AMCSD・COD) を取り込んだら、次の項目を本文に入れる。
-- **Negative displacement parameters (fix)**: a negative B (or U) and the negative directions of an anisotropic tensor that is not positive definite are treated as zero. Previously they increased the calculated intensities at high angles (for some crystals without limit); the diffraction lines of 349 AMCSD and 1,283 COD structures were corrected.
--->
-
 ### Databases
 
 - **Format (cdb4)**: each crystal holds the positions and the X-ray intensities of its powder diffraction lines (d > 0.8 Å) instead of the list of 16 strong d-spacings. `.cdb`, `.cdb2` and `.cdb3` files cannot be read. A database that you saved as `.cdb3` has to be made again by importing the original CIF or AMC files.
 - **AMCSD and COD**: the bundled AMCSD (21,588 structures, about 7.5 MB) and COD (534,955 structures, about 970 MB) were rebuilt in the new format.
-- **Download of COD**: COD is downloaded without asking when the local copy is missing, damaged or different from the distributed one, and the downloaded files are verified. When you load COD for the first time in this version, it is downloaded again even if you already have it; please do not close the window until it is finished. If the distribution site cannot be reached, an undamaged local copy in the new format is used.
+- **Download of COD**: COD is downloaded without asking when the local copy is missing, damaged or different from the distributed one, and the downloaded files are verified. When you load COD for the first time in this version, it is downloaded again even if you already have it; please do not close the window until it is finished. If a download is interrupted, the next load downloads only the files that do not match; files that are unchanged at the distribution site are not downloaded again. If the distribution site cannot be reached, an undamaged local copy in the new format is used.
 - **Adding crystals**: the diffraction lines are calculated when a crystal is added, replaced or imported. This can take some time for a crystal with many atoms.
 
 ### Search
@@ -31,6 +27,7 @@ The crystal databases use a new format (cdb4) that contains powder diffraction l
 ### Crystals
 
 - **Trigonal and hexagonal coordinates (fix)**: when a crystal was read, coordinates close to a multiple of 1/12 could lose their sign, integer part or exponent (−0.3333 became +1/3). The chemical formulas and densities of 25 AMCSD and 925 COD structures were corrected.
+- **Negative displacement parameters (fix)**: a negative B (negative U<sub>iso</sub>), and an anisotropic tensor that is not positive definite in the directions of reflections where its value is negative, are treated as zero (the temperature factor never exceeds 1). Previously the calculated intensities increased at high angles, and became infinite for some crystals. The diffraction lines of 349 AMCSD and 1,283 COD structures changed; their structures (cells, atoms) are unchanged.
 - **Anisotropic displacement parameters (fix)**: in space groups on hexagonal axes with two-fold axes along [210] and [120], or with mirror or glide planes perpendicular to them, the anisotropic temperature factors of these operations were interchanged. Structure factors and the intensities of the diffraction lines change.
 - **Beam Interaction**: the electron scattering factors of neutral atoms are now those of Kirkland (2010) (ions: Peng et al., as before), and the electron range is calculated with the relativistic Bethe stopping power and the Joy–Luo correction.
 - **CIF import**: faster (about 3 times in a test with COD files).
@@ -39,7 +36,7 @@ The crystal databases use a new format (cdb4) that contains powder diffraction l
 
 - **Several database files (fix)**: when several files were selected in `Read Database`, the second and later ones were silently ignored. A database file can also be dropped onto the window.
 - **Loading**: checking the local COD files and waiting for their download no longer block the window. When loading fails halfway, the crystals read so far are not left in the table. A database can be loaded while another CSManager is reading the same file.
-- **Interoperation**: loading a database, and the search repeated automatically after it, no longer send the first crystal to the other applications through the clipboard.
+- **Interoperation**: loading a database, and the search repeated automatically after it, no longer send the first crystal to the other applications through the clipboard. The format of the crystals passed between the applications changed: ReciPro up to v.4.954 and PDIndexer up to v.4.465 ignore the crystals sent from this version and keep their current crystal.
 
 ### Others
 
