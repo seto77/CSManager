@@ -23,3 +23,4 @@ CSManager — это настольное приложение для Windows, �
 - [Взаимодействие с другими программами](6-interoperation.md)
 - [Параметры и язык](7-options-language.md)
 - [Устранение неполадок](troubleshooting.md)
+- [Примечания к выпуску](release-notes.md)

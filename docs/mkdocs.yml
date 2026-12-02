@@ -77,6 +77,7 @@ markdown_extensions:
       generic: true
   - abbr
   - pymdownx.snippets:
+      check_paths: true # 261202Cl 追加
       base_path:
         - docs
         - .
@@ -131,6 +132,7 @@ extra:
       link: /CSManager/ko/
       lang: ko
 
+# 261202Cl 追加: 更新履歴 (release-notes.md)。正本は en と ja、ほかの言語は en の本文を取り込む (check_paths は取り込み元が無いときにビルドを止めるため)
 nav:
   - English:
       - Home: index.md
@@ -148,6 +150,7 @@ nav:
       - 6. Interoperation: en/6-interoperation.md
       - 7. Options and language: en/7-options-language.md
       - Troubleshooting: en/troubleshooting.md
+      - Release notes: en/release-notes.md
   - 日本語:
       - ホーム: ja/index.md
       - 0. メインウィンドウ: ja/0-main-window.md
@@ -164,6 +167,7 @@ nav:
       - 6. 他ソフトとの連携: ja/6-interoperation.md
       - 7. オプションと言語: ja/7-options-language.md
       - トラブルシューティング: ja/troubleshooting.md
+      - 更新履歴: ja/release-notes.md
   - Deutsch:
       - Startseite: de/index.md
       - 0. Hauptfenster: de/0-main-window.md
@@ -180,6 +184,7 @@ nav:
       - 6. Zusammenarbeit mit anderer Software: de/6-interoperation.md
       - 7. Optionen und Sprache: de/7-options-language.md
       - Fehlerbehebung: de/troubleshooting.md
+      - Versionshinweise: de/release-notes.md
   - Français:
       - Accueil: fr/index.md
       - 0. Fenêtre principale: fr/0-main-window.md
@@ -196,6 +201,7 @@ nav:
       - 6. Interopérabilité: fr/6-interoperation.md
       - 7. Options et langue: fr/7-options-language.md
       - Dépannage: fr/troubleshooting.md
+      - Notes de version: fr/release-notes.md
   - Español:
       - Inicio: es/index.md
       - 0. Ventana principal: es/0-main-window.md
@@ -212,6 +218,7 @@ nav:
       - 6. Interoperación: es/6-interoperation.md
       - 7. Opciones e idioma: es/7-options-language.md
       - Solución de problemas: es/troubleshooting.md
+      - Notas de la versión: es/release-notes.md
   - Português:
       - Início: pt/index.md
       - 0. Janela principal: pt/0-main-window.md
@@ -228,6 +235,7 @@ nav:
       - 6. Interação com outros softwares: pt/6-interoperation.md
       - 7. Opções e idioma: pt/7-options-language.md
       - Solução de problemas: pt/troubleshooting.md
+      - Notas de versão: pt/release-notes.md
   - Italiano:
       - Home: it/index.md
       - 0. Finestra principale: it/0-main-window.md
@@ -244,6 +252,7 @@ nav:
       - 6. Interoperabilità con altri software: it/6-interoperation.md
       - 7. Opzioni e lingua: it/7-options-language.md
       - Risoluzione dei problemi: it/troubleshooting.md
+      - Note di rilascio: it/release-notes.md
   - Русский:
       - Главная: ru/index.md
       - 0. Главное окно: ru/0-main-window.md
@@ -260,6 +269,7 @@ nav:
       - 6. Взаимодействие с другими программами: ru/6-interoperation.md
       - 7. Параметры и язык: ru/7-options-language.md
       - Устранение неполадок: ru/troubleshooting.md
+      - Примечания к выпуску: ru/release-notes.md
   - 简体中文:
       - 首页: zh-Hans/index.md
       - 0. 主窗口: zh-Hans/0-main-window.md
@@ -276,6 +286,7 @@ nav:
       - 6. 与其他软件的协同: zh-Hans/6-interoperation.md
       - 7. 选项与语言: zh-Hans/7-options-language.md
       - 故障排查: zh-Hans/troubleshooting.md
+      - 版本说明: zh-Hans/release-notes.md
   - 繁體中文:
       - 首頁: zh-Hant/index.md
       - 0. 主視窗: zh-Hant/0-main-window.md
@@ -292,6 +303,7 @@ nav:
       - 6. 與其他軟體的連動: zh-Hant/6-interoperation.md
       - 7. 選項與語言: zh-Hant/7-options-language.md
       - 疑難排解: zh-Hant/troubleshooting.md
+      - 版本說明: zh-Hant/release-notes.md
   - 한국어:
       - 홈: ko/index.md
       - 0. 메인 윈도우: ko/0-main-window.md
@@ -308,3 +320,4 @@ nav:
       - 6. 다른 소프트웨어와의 연동: ko/6-interoperation.md
       - 7. 옵션과 언어: ko/7-options-language.md
       - 문제 해결: ko/troubleshooting.md
+      - 릴리스 노트: ko/release-notes.md

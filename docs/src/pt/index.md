@@ -23,3 +23,4 @@ Envie opiniões e sugestões por e-mail (seto.y@omu.ac.jp) ou para a página de 
 - [Interação com outros softwares](6-interoperation.md)
 - [Opções e idioma](7-options-language.md)
 - [Solução de problemas](troubleshooting.md)
+- [Notas de versão](release-notes.md)

@@ -23,3 +23,4 @@ CSManager 是一款 Windows 桌面應用程式，可用於搜尋、瀏覽、編�
 - [與其他軟體的連動](6-interoperation.md)
 - [選項與語言](7-options-language.md)
 - [疑難排解](troubleshooting.md)
+- [版本說明](release-notes.md)

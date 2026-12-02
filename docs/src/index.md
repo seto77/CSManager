@@ -23,3 +23,4 @@ Please send your comments and requests by email (seto.y@omu.ac.jp) or to the Git
 - [Interoperation](en/6-interoperation.md)
 - [Options and language](en/7-options-language.md)
 - [Troubleshooting](en/troubleshooting.md)
+- [Release notes](en/release-notes.md)
