@@ -23,3 +23,4 @@ Pour toute remarque ou demande, contactez-nous par courriel (seto.y@omu.ac.jp) o
 - [Interopérabilité](6-interoperation.md)
 - [Options et langue](7-options-language.md)
 - [Dépannage](troubleshooting.md)
+- [Notes de version](release-notes.md)

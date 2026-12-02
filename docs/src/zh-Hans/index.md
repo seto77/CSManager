@@ -23,3 +23,4 @@ CSManager 是一款用于检索、浏览、编辑和导出晶体结构的 Window
 - [与其他软件的协同](6-interoperation.md)
 - [选项与语言](7-options-language.md)
 - [故障排查](troubleshooting.md)
+- [版本说明](release-notes.md)

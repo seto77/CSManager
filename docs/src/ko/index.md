@@ -23,3 +23,4 @@ CSManager는 American Mineralogist Crystal Structure Database (AMCSD)나 Crystal
 - [다른 소프트웨어와의 연동](6-interoperation.md)
 - [옵션과 언어](7-options-language.md)
 - [문제 해결](troubleshooting.md)
+- [릴리스 노트](release-notes.md)

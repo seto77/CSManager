@@ -23,3 +23,4 @@ Anregungen und Wünsche richten Sie bitte per E-Mail (seto.y@omu.ac.jp) oder üb
 - [Zusammenarbeit mit anderer Software](6-interoperation.md)
 - [Optionen und Sprache](7-options-language.md)
 - [Fehlerbehebung](troubleshooting.md)
+- [Versionshinweise](release-notes.md)
