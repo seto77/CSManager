@@ -96,7 +96,9 @@ public partial class FormMain : Form
         // if (File.Exists(appPath + "AMCSD.cdb3")) // 261201Cl 変更前 (2 行)
         //     File.Copy(appPath + "AMCSD.cdb3", UserAppDataPath + "AMCSD.cdb3", true);
         if (File.Exists(appPath + "AMCSD.cdb4")) // 261201Cl 変更 (cdb4)
-            File.Copy(appPath + "AMCSD.cdb4", UserAppDataPath + "AMCSD.cdb4", true);
+            // File.Copy(appPath + "AMCSD.cdb4", UserAppDataPath + "AMCSD.cdb4", true); // 261202Cl 変更前
+            try { File.Copy(appPath + "AMCSD.cdb4", UserAppDataPath + "AMCSD.cdb4", true); } // 261202Cl 変更 (作者の決定): 別の CSManager が読んでいる間 (同時の起動) は写せない。起動は続け、手元の写しを使う
+            catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { }
 
         //UserAppDataPathに空フォルダがあったら削除
         // foreach (var dir in Directory.GetDirectories(UserAppDataPath)) // 261202Cl 変更前 (3 行): 2 つ同時に起動すると、もう一方が消したフォルダーを調べて例外になり、起動が途中で止まった
