@@ -8,7 +8,7 @@
 <!-- --8<-- [start:body] -->
 This page describes what changed in each version of CSManager. The [release page on GitHub](https://github.com/seto77/CSManager/releases) gives only a one-line summary and the download links for each version; the details are written here.
 
-## Next version
+## v.1.914 (2026-12-02)
 
 The crystal databases use a new format (cdb4) that contains powder diffraction lines, and COD is downloaded again. CSManager now runs on .NET 11. Please update ReciPro, PDIndexer and IPAnalyzer together, because crystals cannot be passed between old and new versions.
 

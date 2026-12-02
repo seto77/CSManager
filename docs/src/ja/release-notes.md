@@ -7,7 +7,7 @@
 
 CSManager の各版で何が変わったかをこの頁にまとめます。GitHub の [Release ページ](https://github.com/seto77/CSManager/releases) には各版の 1 行の要約とダウンロードのリンクだけを載せ、詳細はここに書きます。
 
-## 次の版
+## v.1.914 (2026-12-02)
 
 結晶データベースが、粉末回折線を収めた新しい形式 (cdb4) になり、COD は取り直しになります。.NET 11 で動くようになりました。新旧の版のあいだでは結晶を受け渡せないので、ReciPro・PDIndexer・IPAnalyzer も一緒に更新してください。
 

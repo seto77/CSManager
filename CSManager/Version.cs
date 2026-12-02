@@ -18,6 +18,7 @@
         //260805Cl 表記統一: 版番と日付括弧の間にスペースを1つ入れる。⚠この行より上の行(このコメント含む)に半角スペース直後の『ver』を書かない (CI と旧版の更新チェックが History 先頭行より先に拾う)
         static public string History = 
             "History" +
+                "\r\n ver1.914 (2026/12/02) New database format (cdb4) with powder diffraction lines (COD is downloaded again). Moved to .NET 11. Fixed several calculation errors." + // 261202Cl 追加 (作者が決めた文。詳細は docs/src/{ja,en}/release-notes.md)
                 "\r\n ver1.913 (2026/11/06) Renewed AMCSD database (21,588) and COD database (534,898); improved database searching and saving, crystal import and editing, symmetry tools, and the multilingual user interface." + // (261106Ch) Updated databases and shared-library fixes for the new release.
                 "\r\n ver1.912 (2026/06/25) Added arm64 and portable ZIP packages to the distribution. Multilingual user interface." + // 261105Cl 英訳 (以前は日本語で、GitHub の Release の本文にもそのまま載っていた)
                 // 261105Cl 変更前 (日本語。History の先頭行より前に版番の文字列を置かないよう、版番と日付は省いた): 配布ファイルにarm64やportable-zip形式を追加。多言語対応.
