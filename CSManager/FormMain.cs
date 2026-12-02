@@ -99,9 +99,16 @@ public partial class FormMain : Form
             File.Copy(appPath + "AMCSD.cdb4", UserAppDataPath + "AMCSD.cdb4", true);
 
         //UserAppDataPathに空フォルダがあったら削除
+        // foreach (var dir in Directory.GetDirectories(UserAppDataPath)) // 261202Cl 変更前 (3 行): 2 つ同時に起動すると、もう一方が消したフォルダーを調べて例外になり、起動が途中で止まった
+        //     if (!Directory.EnumerateFileSystemEntries(dir).Any())
+        //         Directory.Delete(dir);
         foreach (var dir in Directory.GetDirectories(UserAppDataPath))
-            if (!Directory.EnumerateFileSystemEntries(dir).Any())
-                Directory.Delete(dir);
+            try
+            {
+                if (!Directory.EnumerateFileSystemEntries(dir).Any())
+                    Directory.Delete(dir);
+            }
+            catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { } // 261202Cl 追加 (作者の決定): 消せなくても起動は続ける
 
         initialDialog = new Crystallography.Controls.CommonDialog
         {
