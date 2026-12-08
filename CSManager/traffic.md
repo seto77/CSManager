@@ -1,12 +1,13 @@
 # Traffic Data: CSManager
 
-Last updated: 2026-12-06
+Last updated: 2026-12-08
 
 ## Views
 
 ### Daily (最大14日保持)
 | Date | Total Views | Unique Visitors |
 | ---- | ---- | ---- |
+| 2026-12-06 | 2 | 2 |
 | 2026-12-05 | 5 | 4 |
 | 2026-12-04 | 2 | 2 |
 | 2026-12-03 | 34 | 4 |
@@ -18,13 +19,11 @@ Last updated: 2026-12-06
 | 2026-11-27 | 0 | 0 |
 | 2026-11-26 | 0 | 0 |
 | 2026-11-25 | 1 | 1 |
-| 2026-11-24 | 2 | 2 |
-| 2026-11-23 | 3 | 3 |
 
 ### Weekly (最大14週保持)
 | Period | Total Views | Unique Visitors |
 | ---- | ---- | ---- |
-| 2026-W49 | 46 | 14 |
+| 2026-W49 | 48 | 16 |
 | 2026-W48 | 9 | 9 |
 | 2026-W47 | 13 | 10 |
 | 2026-W46 | 11 | 10 |
@@ -37,12 +36,11 @@ Last updated: 2026-12-06
 | 2026-W39 | 13 | 10 |
 | 2026-W38 | 14 | 10 |
 | 2026-W37 | 18 | 10 |
-| 2026-W36 | 18 | 10 |
 
 ### Monthly (最大12か月保持)
 | Period | Total Views | Unique Visitors |
 | ---- | ---- | ---- |
-| 2026-12 | 45 | 13 |
+| 2026-12 | 47 | 15 |
 | 2026-11 | 75 | 60 |
 | 2026-10 | 73 | 53 |
 | 2026-09 | 88 | 44 |
@@ -56,13 +54,14 @@ Last updated: 2026-12-06
 ### Yearly (無制限)
 | Period | Total Views | Unique Visitors |
 | ---- | ---- | ---- |
-| 2026 | 646 | 367 |
+| 2026 | 648 | 369 |
 
 ## Clones
 
 ### Daily (最大14日保持)
 | Date | Total Clones | Unique Cloners |
 | ---- | ---- | ---- |
+| 2026-12-06 | 267 | 19 |
 | 2026-12-05 | 206 | 32 |
 | 2026-12-04 | 818 | 259 |
 | 2026-12-03 | 1653 | 129 |
@@ -74,13 +73,11 @@ Last updated: 2026-12-06
 | 2026-11-27 | 18 | 10 |
 | 2026-11-26 | 6 | 6 |
 | 2026-11-25 | 14 | 13 |
-| 2026-11-24 | 262 | 14 |
-| 2026-11-23 | 334 | 99 |
 
 ### Weekly (最大14週保持)
 | Period | Total Clones | Unique Cloners |
 | ---- | ---- | ---- |
-| 2026-W49 | 3579 | 542 |
+| 2026-W49 | 3846 | 561 |
 | 2026-W48 | 918 | 149 |
 | 2026-W47 | 399 | 72 |
 | 2026-W46 | 5517 | 283 |
@@ -93,12 +90,11 @@ Last updated: 2026-12-06
 | 2026-W39 | 308 | 42 |
 | 2026-W38 | 55 | 42 |
 | 2026-W37 | 45 | 29 |
-| 2026-W36 | 33 | 25 |
 
 ### Monthly (最大12か月保持)
 | Period | Total Clones | Unique Cloners |
 | ---- | ---- | ---- |
-| 2026-12 | 3578 | 541 |
+| 2026-12 | 3845 | 560 |
 | 2026-11 | 18279 | 984 |
 | 2026-10 | 1339 | 502 |
 | 2026-09 | 975 | 149 |
@@ -112,34 +108,33 @@ Last updated: 2026-12-06
 ### Yearly (無制限)
 | Period | Total Clones | Unique Cloners |
 | ---- | ---- | ---- |
-| 2026 | 25528 | 2820 |
+| 2026 | 25795 | 2839 |
 
 ## Referrers
 
 ### Weekly (最大2週保持)
 | Period | Referrer | Total Count | Unique |
 | ---- | ---- | ---- | ---- |
+| 2026-W50 | Bing | 3 | 3 |
+| 2026-W50 | github.com | 3 | 3 |
+| 2026-W50 | Google | 2 | 2 |
+| 2026-W50 | seto77.github.io | 2 | 2 |
+| 2026-W50 | yseto.net | 2 | 2 |
 | 2026-W49 | yseto.net | 25 | 24 |
 | 2026-W49 | Google | 16 | 16 |
 | 2026-W49 | seto77.github.io | 10 | 10 |
 | 2026-W49 | Bing | 9 | 9 |
 | 2026-W49 | github.com | 8 | 8 |
 | 2026-W49 | Baidu | 6 | 6 |
-| 2026-W48 | yseto.net | 48 | 42 |
-| 2026-W48 | Google | 20 | 20 |
-| 2026-W48 | Baidu | 6 | 6 |
-| 2026-W48 | github.com | 5 | 5 |
-| 2026-W48 | Yahoo | 4 | 4 |
-| 2026-W48 | seto77.github.io | 3 | 3 |
 
 ### Monthly (最大3か月保持)
 | Period | Referrer | Total Count | Unique |
 | ---- | ---- | ---- | ---- |
-| 2026-12 | yseto.net | 25 | 24 |
-| 2026-12 | Google | 16 | 16 |
-| 2026-12 | seto77.github.io | 10 | 10 |
-| 2026-12 | Bing | 9 | 9 |
-| 2026-12 | github.com | 8 | 8 |
+| 2026-12 | yseto.net | 27 | 26 |
+| 2026-12 | Google | 18 | 18 |
+| 2026-12 | seto77.github.io | 12 | 12 |
+| 2026-12 | Bing | 12 | 12 |
+| 2026-12 | github.com | 11 | 11 |
 | 2026-12 | Baidu | 6 | 6 |
 | 2026-11 | aocr.org | 295 | 295 |
 | 2026-11 | yseto.net | 136 | 125 |
@@ -160,12 +155,12 @@ Last updated: 2026-12-06
 ### Yearly (無制限)
 | Period | Referrer | Total Count | Unique |
 | ---- | ---- | ---- | ---- |
-| 2026 | yseto.net | 1693 | 1159 |
-| 2026 | github.com | 889 | 539 |
-| 2026 | Google | 742 | 371 |
-| 2026 | Bing | 318 | 254 |
+| 2026 | yseto.net | 1695 | 1161 |
+| 2026 | github.com | 892 | 542 |
+| 2026 | Google | 744 | 373 |
+| 2026 | Bing | 321 | 257 |
 | 2026 | aocr.org | 305 | 305 |
-| 2026 | seto77.github.io | 84 | 58 |
+| 2026 | seto77.github.io | 86 | 60 |
 | 2026 | chatgpt.com | 30 | 30 |
 | 2026 | search.brave.com | 28 | 28 |
 | 2026 | github-com.btglss.net | 14 | 14 |
@@ -179,6 +174,16 @@ Last updated: 2026-12-06
 ### Weekly (最大2週保持)
 | Period | Path | Title | Total Count | Unique |
 | ---- | ---- | ---- | ---- | ---- |
+| 2026-W50 | /seto77/CSManager | Overview | 11 | 9 |
+| 2026-W50 | /seto77/CSManager/tree/master/COD | /tree/master/COD | 11 | 2 |
+| 2026-W50 | /seto77/CSManager/forks | /forks | 7 | 7 |
+| 2026-W50 | /seto77/CSManager/tree/master/COD/COD | /tree/master/COD/COD | 6 | 2 |
+| 2026-W50 | /seto77/CSManager/releases/tag/v.1.913 | /releases/tag/v.1.913 | 4 | 4 |
+| 2026-W50 | /seto77/CSManager/releases | /releases | 3 | 3 |
+| 2026-W50 | /seto77/CSManager/blob/master/COD/COD/COD.000 | /blob/master/COD/COD/COD.000 | 3 | 2 |
+| 2026-W50 | /seto77/CSManager/blob/master/COD/COD.cdb4 | /blob/master/COD/COD.cdb4 | 3 | 1 |
+| 2026-W50 | /seto77/CSManager/issues | /issues | 2 | 2 |
+| 2026-W50 | /seto77/CSManager/tree/master | /tree/master | 2 | 1 |
 | 2026-W49 | /seto77/CSManager/releases/tag/v.1.913 | /releases/tag/v.1.913 | 43 | 42 |
 | 2026-W49 | /seto77/CSManager | Overview | 38 | 32 |
 | 2026-W49 | /seto77/CSManager/tree/master/COD | /tree/master/COD | 33 | 6 |
@@ -191,31 +196,21 @@ Last updated: 2026-12-06
 | 2026-W49 | /seto77/CSManager/tree/master | /tree/master | 6 | 3 |
 | 2026-W49 | /seto77/CSManager/releases | /releases | 6 | 6 |
 | 2026-W49 | /seto77/CSManager/commits/master/README.md | /commits/master/README.md | 2 | 2 |
-| 2026-W48 | /seto77/CSManager/releases/tag/v.1.913 | /releases/tag/v.1.913 | 65 | 59 |
-| 2026-W48 | /seto77/CSManager/blob/master/README.md | /blob/master/README.md | 24 | 24 |
-| 2026-W48 | /seto77/CSManager | Overview | 22 | 22 |
-| 2026-W48 | /seto77/CSManager/releases | /releases | 10 | 10 |
-| 2026-W48 | /seto77/CSManager/commits/master/README.md | /commits/master/README.md | 6 | 6 |
-| 2026-W48 | /seto77/CSManager/blob/master/.gitmodules | /blob/master/.gitmodules | 5 | 5 |
-| 2026-W48 | /seto77/CSManager/tree/master/CSManager | /tree/master/CSManager | 3 | 3 |
-| 2026-W48 | /seto77/CSManager/blob/master/LICENSE.md | /blob/master/LICENSE.md | 2 | 2 |
-| 2026-W48 | /seto77/CSManager/forks | /forks | 1 | 1 |
-| 2026-W48 | /seto77/CSManager/issues | /issues | 1 | 1 |
 
 ### Monthly (最大3か月保持)
 | Period | Path | Title | Total Count | Unique |
 | ---- | ---- | ---- | ---- | ---- |
-| 2026-12 | /seto77/CSManager/releases/tag/v.1.913 | /releases/tag/v.1.913 | 43 | 42 |
-| 2026-12 | /seto77/CSManager | Overview | 38 | 32 |
-| 2026-12 | /seto77/CSManager/tree/master/COD | /tree/master/COD | 33 | 6 |
-| 2026-12 | /seto77/CSManager/forks | /forks | 20 | 20 |
-| 2026-12 | /seto77/CSManager/tree/master/COD/COD | /tree/master/COD/COD | 18 | 6 |
+| 2026-12 | /seto77/CSManager | Overview | 49 | 41 |
+| 2026-12 | /seto77/CSManager/releases/tag/v.1.913 | /releases/tag/v.1.913 | 47 | 46 |
+| 2026-12 | /seto77/CSManager/tree/master/COD | /tree/master/COD | 44 | 8 |
+| 2026-12 | /seto77/CSManager/forks | /forks | 27 | 27 |
+| 2026-12 | /seto77/CSManager/tree/master/COD/COD | /tree/master/COD/COD | 24 | 8 |
 | 2026-12 | /seto77/CSManager/blob/master/README.md | /blob/master/README.md | 13 | 13 |
-| 2026-12 | /seto77/CSManager/issues | /issues | 10 | 10 |
-| 2026-12 | /seto77/CSManager/blob/master/COD/COD/COD.000 | /blob/master/COD/COD/COD.000 | 9 | 6 |
-| 2026-12 | /seto77/CSManager/blob/master/COD/COD.cdb4 | /blob/master/COD/COD.cdb4 | 9 | 3 |
-| 2026-12 | /seto77/CSManager/tree/master | /tree/master | 6 | 3 |
-| 2026-12 | /seto77/CSManager/releases | /releases | 6 | 6 |
+| 2026-12 | /seto77/CSManager/issues | /issues | 12 | 12 |
+| 2026-12 | /seto77/CSManager/blob/master/COD/COD/COD.000 | /blob/master/COD/COD/COD.000 | 12 | 8 |
+| 2026-12 | /seto77/CSManager/blob/master/COD/COD.cdb4 | /blob/master/COD/COD.cdb4 | 12 | 4 |
+| 2026-12 | /seto77/CSManager/releases | /releases | 9 | 9 |
+| 2026-12 | /seto77/CSManager/tree/master | /tree/master | 8 | 4 |
 | 2026-12 | /seto77/CSManager/commits/master/README.md | /commits/master/README.md | 2 | 2 |
 | 2026-11 | /seto77/CSManager | Overview | 237 | 187 |
 | 2026-11 | /seto77/CSManager/releases/tag/v.1.913 | /releases/tag/v.1.913 | 131 | 120 |
@@ -265,24 +260,24 @@ Last updated: 2026-12-06
 ### Yearly (無制限)
 | Period | Path | Title | Total Count | Unique |
 | ---- | ---- | ---- | ---- | ---- |
-| 2026 | /seto77/CSManager | Overview | 1626 | 1215 |
+| 2026 | /seto77/CSManager | Overview | 1637 | 1224 |
 | 2026 | /seto77/CSManager/releases/tag/v.1.910 | /releases/tag/v.1.910 | 1181 | 801 |
 | 2026 | /seto77/CSManager/releases/tag/v.1.912 | /releases/tag/v.1.912 | 934 | 755 |
-| 2026 | /seto77/CSManager/releases | /releases | 665 | 591 |
-| 2026 | /seto77/CSManager/tree/master/COD | /tree/master/COD | 273 | 70 |
+| 2026 | /seto77/CSManager/releases | /releases | 668 | 594 |
+| 2026 | /seto77/CSManager/tree/master/COD | /tree/master/COD | 284 | 72 |
 | 2026 | /seto77/CSManager/blob/master/README.md | /blob/master/README.md | 258 | 230 |
-| 2026 | /seto77/CSManager/releases/tag/v.1.913 | /releases/tag/v.1.913 | 174 | 162 |
-| 2026 | /seto77/CSManager/forks | /forks | 132 | 132 |
-| 2026 | /seto77/CSManager/issues | /issues | 129 | 117 |
-| 2026 | /seto77/CSManager/tree/master/COD/COD | /tree/master/COD/COD | 112 | 44 |
-| 2026 | /seto77/CSManager/tree/master | /tree/master | 96 | 37 |
+| 2026 | /seto77/CSManager/releases/tag/v.1.913 | /releases/tag/v.1.913 | 178 | 166 |
+| 2026 | /seto77/CSManager/forks | /forks | 139 | 139 |
+| 2026 | /seto77/CSManager/issues | /issues | 131 | 119 |
+| 2026 | /seto77/CSManager/tree/master/COD/COD | /tree/master/COD/COD | 118 | 46 |
+| 2026 | /seto77/CSManager/tree/master | /tree/master | 98 | 38 |
 | 2026 | /seto77/CSManager/releases/tag/v.1.909 | /releases/tag/v.1.909 | 74 | 52 |
 | 2026 | /seto77/CSManager/tree/master/CSManager | /tree/master/CSManager | 62 | 48 |
 | 2026 | /seto77/CSManager/blob/master/COD/COD.cdb3 | /blob/master/COD/COD.cdb3 | 55 | 27 |
 | 2026 | /seto77/CSManager/tree/master/CSManagerSetup.Wix | /tree/master/CSManagerSetup.Wix | 46 | 46 |
 | 2026 | /seto77/CSManager/commit/207f2f5a0a36a47c0fc09c6e44703fce653eb407 | /commit/207f2f5a0a36a47c0fc09c6e44703fce653eb407 | 36 | 36 |
 | 2026 | /seto77/CSManager/blob/master/LICENSE.md | /blob/master/LICENSE.md | 33 | 33 |
-| 2026 | /seto77/CSManager/blob/master/COD/COD/COD.000 | /blob/master/COD/COD/COD.000 | 30 | 27 |
+| 2026 | /seto77/CSManager/blob/master/COD/COD/COD.000 | /blob/master/COD/COD/COD.000 | 33 | 29 |
 | 2026 | /seto77/CSManager/tree/master/CSManagerSetup | /tree/master/CSManagerSetup | 28 | 14 |
 | 2026 | /seto77/CSManager/blob/master/CSManager/AMCSD.cdb3 | /blob/master/CSManager/AMCSD.cdb3 | 28 | 14 |
 | 2026 | /seto77/CSManager/releases/tag/v.1.897 | /releases/tag/v.1.897 | 26 | 26 |
@@ -303,12 +298,12 @@ Last updated: 2026-12-06
 | 2026 | /seto77/CSManager/blob/master/.gitattributes | /blob/master/.gitattributes | 13 | 13 |
 | 2026 | /seto77/CSManager/tree/master/Crystallography | /tree/master/Crystallography | 12 | 12 |
 | 2026 | /seto77/CSManager/commit/137fb7e30b360d27a6b83ea1193bc8bac3e54581 | /commit/137fb7e30b360d27a6b83ea1193bc8bac3e54581 | 12 | 12 |
+| 2026 | /seto77/CSManager/blob/master/COD/COD.cdb4 | /blob/master/COD/COD.cdb4 | 12 | 4 |
 | 2026 | /seto77/CSManager/blob/master/THIRD-PARTY-NOTICES.md | /blob/master/THIRD-PARTY-NOTICES.md | 11 | 11 |
 | 2026 | /seto77/CSManager/blob/master/Screenshots/PeriodicTable.png | /blob/master/Screenshots/PeriodicTable.png | 11 | 11 |
 | 2026 | /seto77/CSManager/blob/master/CODE_SIGNING.md | /blob/master/CODE_SIGNING.md | 11 | 11 |
 | 2026 | /seto77/CSManager/commits/master/README.md | /commits/master/README.md | 11 | 11 |
 | 2026 | /seto77/CSManager/pulse | /pulse | 9 | 9 |
-| 2026 | /seto77/CSManager/blob/master/COD/COD.cdb4 | /blob/master/COD/COD.cdb4 | 9 | 3 |
 | 2026 | /seto77/CSManager/security | /security | 8 | 8 |
 | 2026 | /seto77/CSManager/blob/master/.gitmodules | /blob/master/.gitmodules | 8 | 8 |
 | 2026 | /seto77/CSManager/tree/master/Crystallography/Crystal | /tree/master/Crystallography/Crystal | 7 | 7 |
@@ -323,9 +318,9 @@ Last updated: 2026-12-06
 
 | Release Tag | Release Date | Asset Name | Download Count |
 | ---- | ---- | ---- | ---- |
-| v.1.914 | 2026-12-02 | CSManager-setup.msi | 14 |
+| v.1.914 | 2026-12-02 | CSManager-setup.msi | 15 |
 | v.1.914 | 2026-12-02 | CSManager-setup_arm64.msi | 2 |
-| v.1.914 | 2026-12-02 | CSManager-v.1.914.zip | 87 |
+| v.1.914 | 2026-12-02 | CSManager-v.1.914.zip | 96 |
 | v.1.914 | 2026-12-02 | CSManager-v.1.914_arm64.zip | 2 |
 | v.1.914 | 2026-12-02 | CSManagerSetup.msi | 2 |
 | v.1.913 | 2026-11-06 | CSManager-setup.msi | 39 |
@@ -333,46 +328,47 @@ Last updated: 2026-12-06
 | v.1.913 | 2026-11-06 | CSManager-v.1.913.zip | 59 |
 | v.1.913 | 2026-11-06 | CSManager-v.1.913_arm64.zip | 4 |
 | v.1.913 | 2026-11-06 | CSManagerSetup.msi | 8 |
-| v.1.912 | 2026-06-25 | CSManager-setup.msi | 162 |
-| v.1.912 | 2026-06-25 | CSManager-setup_arm64.msi | 9 |
+| v.1.912 | 2026-06-25 | CSManager-setup.msi | 163 |
+| v.1.912 | 2026-06-25 | CSManager-setup_arm64.msi | 10 |
 | v.1.912 | 2026-06-25 | CSManager-v.1.912.zip | 45 |
 | v.1.912 | 2026-06-25 | CSManager-v.1.912_arm64.zip | 9 |
-| v.1.912 | 2026-06-25 | CSManagerSetup.msi | 26 |
-| v.1.910 | 2026-04-05 | CSManagerSetup.msi | 125 |
-| v.1.909 | 2025-12-12 | CSManagerSetup.msi | 117 |
-| v.1.905 | 2025-11-26 | CSManagerSetup.msi | 45 |
-| v.1.904 | 2025-11-14 | CSManagerSetup.msi | 32 |
-| v.1.903 | 2025-05-29 | CSManagerSetup.msi | 218 |
-| v.1.901 | 2025-05-11 | CSManagerSetup.msi | 38 |
-| v.1.900 | 2025-01-16 | CSManagerSetup.msi | 153 |
-| v.1.899 | 2024-12-06 | CSManagerSetup.msi | 65 |
-| v.1.898 | 2024-11-13 | CSManagerSetup.msi | 58 |
-| v.1.897 | 2024-07-04 | CSManagerSetup.msi | 179 |
-| v.1.896 | 2024-01-13 | CSManagerSetup.msi | 213 |
-| v.1.895 | 2023-09-29 | CSManagerSetup.msi | 49 |
-| v.1.894 | 2022-11-15 | CSManagerSetup.msi | 635 |
-| v.1.893 | 2022-10-27 | CSManagerSetup.msi | 45 |
-| v.1.892 | 2022-10-26 | CSManagerSetup.msi | 18 |
-| v.1.891 | 2022-10-25 | CSManagerSetup.msi | 22 |
-| v.1.890 | 2021-11-12 | CSManagerSetup.msi | 591 |
-| v.1.888 | 2021-07-16 | CSManagerSetup.msi | 203 |
-| v.1.887 | 2021-07-15 | CSManagerSetup.msi | 19 |
-| v.1.886 | 2021-03-23 | CSManagerSetup.msi | 296 |
-| v.1.885 | 2020-12-10 | CSManagerSetup.msi | 245 |
-| v.1.884 | 2020-11-18 | CSManagerSetup.msi | 74 |
-| v.1.883 | 2020-07-28 | CSManagerSetup.msi | 262 |
-| v.1.881 | 2020-07-09 | CSManagerSetup.msi | 67 |
-| v.1.880 | 2020-06-06 | CSManagerSetup.msi | 86 |
-| v.1.879 | 2020-05-15 | CSManagerSetup.msi | 43 |
-| v.1.878 | 2020-05-14 | CSManagerSetup.msi | 11 |
+| v.1.912 | 2026-06-25 | CSManagerSetup.msi | 27 |
+| v.1.910 | 2026-04-05 | CSManagerSetup.msi | 126 |
+| v.1.909 | 2025-12-12 | CSManagerSetup.msi | 118 |
+| v.1.905 | 2025-11-26 | CSManagerSetup.msi | 46 |
+| v.1.904 | 2025-11-14 | CSManagerSetup.msi | 33 |
+| v.1.903 | 2025-05-29 | CSManagerSetup.msi | 219 |
+| v.1.901 | 2025-05-11 | CSManagerSetup.msi | 39 |
+| v.1.900 | 2025-01-16 | CSManagerSetup.msi | 154 |
+| v.1.899 | 2024-12-06 | CSManagerSetup.msi | 66 |
+| v.1.898 | 2024-11-13 | CSManagerSetup.msi | 59 |
+| v.1.897 | 2024-07-04 | CSManagerSetup.msi | 180 |
+| v.1.896 | 2024-01-13 | CSManagerSetup.msi | 214 |
+| v.1.895 | 2023-09-29 | CSManagerSetup.msi | 50 |
+| v.1.894 | 2022-11-15 | CSManagerSetup.msi | 636 |
+| v.1.893 | 2022-10-27 | CSManagerSetup.msi | 46 |
+| v.1.892 | 2022-10-26 | CSManagerSetup.msi | 19 |
+| v.1.891 | 2022-10-25 | CSManagerSetup.msi | 23 |
+| v.1.890 | 2021-11-12 | CSManagerSetup.msi | 592 |
+| v.1.888 | 2021-07-16 | CSManagerSetup.msi | 204 |
+| v.1.887 | 2021-07-15 | CSManagerSetup.msi | 20 |
+| v.1.886 | 2021-03-23 | CSManagerSetup.msi | 297 |
+| v.1.885 | 2020-12-10 | CSManagerSetup.msi | 246 |
+| v.1.884 | 2020-11-18 | CSManagerSetup.msi | 75 |
+| v.1.883 | 2020-07-28 | CSManagerSetup.msi | 263 |
+| v.1.881 | 2020-07-09 | CSManagerSetup.msi | 68 |
+| v.1.880 | 2020-06-06 | CSManagerSetup.msi | 87 |
+| v.1.879 | 2020-05-15 | CSManagerSetup.msi | 44 |
+| v.1.878 | 2020-05-14 | CSManagerSetup.msi | 12 |
 
-**TOTAL: 4383**
+**TOTAL: 4423**
 
 ## Stats
 
 ### Daily (最大14日保持)
 | Date | Stars | Forks | Open Issues | Watchers |
 | ---- | ---- | ---- | ---- | ---- |
+| 2026-12-08 | 9 | 2 | 0 | 2 |
 | 2026-12-06 | 9 | 2 | 0 | 2 |
 | 2026-12-05 | 9 | 2 | 0 | 2 |
 | 2026-12-04 | 9 | 2 | 0 | 2 |
@@ -384,11 +380,11 @@ Last updated: 2026-12-06
 | 2026-11-27 | 9 | 2 | 0 | 2 |
 | 2026-11-26 | 9 | 2 | 0 | 2 |
 | 2026-11-25 | 9 | 2 | 0 | 2 |
-| 2026-11-24 | 9 | 2 | 0 | 2 |
 
 ### Weekly (最大14週保持)
 | Period | Stars | Forks | Open Issues | Watchers |
 | ---- | ---- | ---- | ---- | ---- |
+| 2026-W50 | 9 | 2 | 0 | 2 |
 | 2026-W49 | 9 | 2 | 0 | 2 |
 | 2026-W48 | 9 | 2 | 0 | 2 |
 | 2026-W47 | 9 | 2 | 0 | 2 |
@@ -402,7 +398,6 @@ Last updated: 2026-12-06
 | 2026-W39 | 9 | 2 | 0 | 2 |
 | 2026-W38 | 9 | 2 | 0 | 2 |
 | 2026-W37 | 9 | 2 | 0 | 2 |
-| 2026-W36 | 9 | 2 | 0 | 2 |
 
 ### Monthly (最大12か月保持)
 | Period | Stars | Forks | Open Issues | Watchers |
@@ -422,4 +417,4 @@ Last updated: 2026-12-06
 | ---- | ---- | ---- | ---- | ---- |
 | 2026 | 9 | 2 | 0 | 2 |
 
-<!-- meta: last_collected_paths=2026-12-06 last_collected_referrers=2026-12-06 -->
+<!-- meta: last_collected_paths=2026-12-08 last_collected_referrers=2026-12-08 -->
