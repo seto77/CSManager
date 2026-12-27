@@ -40,7 +40,7 @@ Target framework: `net11.0-windows`. The .NET runtime itself is framework-depend
 |------|--------|
 | Name | American Mineralogist Crystal Structure Database (AMCSD) |
 | Bundled or downloaded | **Bundled** — `AMCSD.cdb4` (~7.5 MB; Brotli + MemoryPack compressed `.cdb4` format). Shipped via `CSManager.csproj` `<Content Include="AMCSD.cdb4">` and copied to the user app-data folder at startup. |
-| Content | 21,588 crystal structures (2026-12-02 database update in the `.cdb4` format; matches `Version.cs`). |
+| Content | 21,588 crystal structures (2026-12-28 database update in the `.cdb4` format; matches `Version.cs`). |
 | Upstream URL | http://rruff.geo.arizona.edu/AMS/amcsd.php |
 | Required citation | Downs, R. T. & Hall-Wallace, M. (2003). The American Mineralogist Crystal Structure Database. *American Mineralogist*, **88**, 247-250. |
 | Signed by CSManager? | N/A (data file, not code) — ships inside the installer. |
@@ -51,7 +51,7 @@ Target framework: `net11.0-windows`. The .NET runtime itself is framework-depend
 | Item | Detail |
 |------|--------|
 | Name | Crystallography Open Database (COD) |
-| Bundled or downloaded | **Downloaded on demand** (when the local copy is missing or is not the latest), NOT bundled (534,955 structures; 2026-12-02 database update, ~967.9 MB across 26 data files). Same `.cdb4` format as AMCSD, re-packaged by the author. |
+| Bundled or downloaded | **Downloaded on demand** (when the local copy is missing or is not the latest), NOT bundled (534,917 structures; 2026-12-28 database update, ~969.9 MB across 26 data files). Same `.cdb4` format as AMCSD, re-packaged by the author. |
 | Download source | **This repository's own mirror**: `https://github.com/seto77/CSManager/raw/master/COD/` (CSManager is the COD mirror that its sibling apps also use). |
 | Upstream URL | https://www.crystallography.net/cod/ |
 | License | COD data are released to the **public domain** / open terms; redistribution is **permitted**. This repository (`seto77/CSManager`) hosts the COD mirror that CSManager and its sibling apps (ReciPro, PDIndexer) download from. |
