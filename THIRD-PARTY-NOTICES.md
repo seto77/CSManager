@@ -51,7 +51,7 @@ Target framework: `net11.0-windows`. The .NET runtime itself is framework-depend
 | Item | Detail |
 |------|--------|
 | Name | Crystallography Open Database (COD) |
-| Bundled or downloaded | **Downloaded on demand** (when the local copy is missing or is not the latest), NOT bundled (534,917 structures; 2026-12-28 database update, ~969.9 MB across 26 data files). Same `.cdb4` format as AMCSD, re-packaged by the author. |
+| Bundled or downloaded | **Downloaded on demand** (when the local copy is missing or is not the latest), NOT bundled (534,917 structures; 2026-12-28 database update, ~971.7 MB across 26 data files). Same `.cdb4` format as AMCSD, re-packaged by the author. |
 | Download source | **This repository's own mirror**: `https://github.com/seto77/CSManager/raw/master/COD/` (CSManager is the COD mirror that its sibling apps also use). |
 | Upstream URL | https://www.crystallography.net/cod/ |
 | License | COD data are released to the **public domain** / open terms; redistribution is **permitted**. This repository (`seto77/CSManager`) hosts the COD mirror that CSManager and its sibling apps (ReciPro, PDIndexer) download from. |
