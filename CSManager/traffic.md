@@ -7,6 +7,7 @@ Last updated: 2026-12-29
 ### Daily (最大14日保持)
 | Date | Total Views | Unique Visitors |
 | ---- | ---- | ---- |
+| 2026-12-28 | 5 | 4 |
 | 2026-12-27 | 3 | 3 |
 | 2026-12-26 | 14 | 3 |
 | 2026-12-25 | 9 | 4 |
@@ -23,6 +24,7 @@ Last updated: 2026-12-29
 ### Weekly (最大14週保持)
 | Period | Total Views | Unique Visitors |
 | ---- | ---- | ---- |
+| 2026-W53 | 5 | 4 |
 | 2026-W52 | 38 | 22 |
 | 2026-W51 | 17 | 15 |
 | 2026-W50 | 19 | 16 |
@@ -40,7 +42,7 @@ Last updated: 2026-12-29
 ### Monthly (最大12か月保持)
 | Period | Total Views | Unique Visitors |
 | ---- | ---- | ---- |
-| 2026-12 | 121 | 68 |
+| 2026-12 | 126 | 72 |
 | 2026-11 | 75 | 60 |
 | 2026-10 | 73 | 53 |
 | 2026-09 | 88 | 44 |
@@ -54,13 +56,14 @@ Last updated: 2026-12-29
 ### Yearly (無制限)
 | Period | Total Views | Unique Visitors |
 | ---- | ---- | ---- |
-| 2026 | 722 | 422 |
+| 2026 | 727 | 426 |
 
 ## Clones
 
 ### Daily (最大14日保持)
 | Date | Total Clones | Unique Cloners |
 | ---- | ---- | ---- |
+| 2026-12-28 | 32 | 14 |
 | 2026-12-27 | 163 | 86 |
 | 2026-12-26 | 28 | 15 |
 | 2026-12-25 | 11 | 7 |
@@ -77,6 +80,7 @@ Last updated: 2026-12-29
 ### Weekly (最大14週保持)
 | Period | Total Clones | Unique Cloners |
 | ---- | ---- | ---- |
+| 2026-W53 | 32 | 14 |
 | 2026-W52 | 1570 | 155 |
 | 2026-W51 | 75 | 50 |
 | 2026-W50 | 1664 | 216 |
@@ -94,7 +98,7 @@ Last updated: 2026-12-29
 ### Monthly (最大12か月保持)
 | Period | Total Clones | Unique Cloners |
 | ---- | ---- | ---- |
-| 2026-12 | 7154 | 981 |
+| 2026-12 | 7186 | 995 |
 | 2026-11 | 18279 | 984 |
 | 2026-10 | 1339 | 502 |
 | 2026-09 | 975 | 149 |
@@ -108,7 +112,7 @@ Last updated: 2026-12-29
 ### Yearly (無制限)
 | Period | Total Clones | Unique Cloners |
 | ---- | ---- | ---- |
-| 2026 | 29104 | 3260 |
+| 2026 | 29136 | 3274 |
 
 ## Referrers
 
@@ -333,7 +337,7 @@ Last updated: 2026-12-29
 | ---- | ---- | ---- | ---- |
 | v.1.914 | 2026-12-02 | CSManager-setup.msi | 60 |
 | v.1.914 | 2026-12-02 | CSManager-setup_arm64.msi | 2 |
-| v.1.914 | 2026-12-02 | CSManager-v.1.914.zip | 154 |
+| v.1.914 | 2026-12-02 | CSManager-v.1.914.zip | 158 |
 | v.1.914 | 2026-12-02 | CSManager-v.1.914_arm64.zip | 4 |
 | v.1.914 | 2026-12-02 | CSManagerSetup.msi | 8 |
 | v.1.913 | 2026-11-06 | CSManager-setup.msi | 41 |
@@ -374,7 +378,7 @@ Last updated: 2026-12-29
 | v.1.879 | 2020-05-15 | CSManagerSetup.msi | 44 |
 | v.1.878 | 2020-05-14 | CSManagerSetup.msi | 14 |
 
-**TOTAL: 4543**
+**TOTAL: 4547**
 
 ## Stats
 
