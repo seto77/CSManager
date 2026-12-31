@@ -729,7 +729,8 @@ public partial class FormMain : Form
                 if (CrystalControl.ReadCrystalFile(dlg.FileName, showError: true) is Crystal c) // 261231Cl 変更 (作者の決定): 読めなかった理由と、読めたときの注意を出す
                     crystalDatabaseControl.AddCrystal(c.ToCrystal2());
             }
-            catch { }
+            //catch { } // 261231Cl 変更前
+            catch (Exception ex) { MessageBox.Show(this, ex.Message, Text, MessageBoxButtons.OK, MessageBoxIcon.Error); } // 261231Cl 変更: 一覧に加えられなかったときも知らせる
         }
     }
 
