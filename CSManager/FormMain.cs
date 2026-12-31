@@ -723,9 +723,11 @@ public partial class FormMain : Form
         {
             try
             {
-                Crystal2 c = ConvertCrystalData.ConvertToCrystal(dlg.FileName).ToCrystal2();
-                if (c != null)
-                    crystalDatabaseControl.AddCrystal(c);
+                // Crystal2 c = ConvertCrystalData.ConvertToCrystal(dlg.FileName).ToCrystal2(); // 261231Cl 変更前: 読めないと例外を黙って捨てていた
+                // if (c != null)
+                //     crystalDatabaseControl.AddCrystal(c);
+                if (CrystalControl.ReadCrystalFile(dlg.FileName, showError: true) is Crystal c) // 261231Cl 変更 (作者の決定): 読めなかった理由と、読めたときの注意を出す
+                    crystalDatabaseControl.AddCrystal(c.ToCrystal2());
             }
             catch { }
         }
